@@ -1,0 +1,169 @@
+"use client";
+
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import { Check, ShoppingCart, X } from "lucide-react";
+import { Button } from "@/components/ui";
+
+export interface BuyNowOption {
+  id: string;
+  title: string;
+  billingBadge: string;
+}
+
+export interface BuyNowTriggerProps {
+  packageName: string;
+  options: BuyNowOption[];
+  defaultSelectedId?: string;
+}
+
+export function BuyNowTrigger({
+  packageName,
+  options,
+  defaultSelectedId,
+}: BuyNowTriggerProps) {
+  const router = useRouter();
+  const [isOpen, setIsOpen] = useState(false);
+  const [selectedIds, setSelectedIds] = useState<string[]>(() =>
+    defaultSelectedId ? [defaultSelectedId] : options.map((o) => o.id)
+  );
+
+  const openModal = () => {
+    setSelectedIds(
+      defaultSelectedId ? [defaultSelectedId] : options.map((o) => o.id)
+    );
+    setIsOpen(true);
+  };
+
+  const toggleOption = (id: string) => {
+    setSelectedIds((prev) =>
+      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
+    );
+  };
+
+  const handleProceed = () => {
+    const selectedTitles = options
+      .filter((opt) => selectedIds.includes(opt.id))
+      .map((opt) => opt.title);
+
+    const params = new URLSearchParams();
+    params.set("package", packageName);
+    if (selectedTitles.length > 0) {
+      params.set("selected", selectedTitles.join(", "));
+    }
+
+    setIsOpen(false);
+    router.push(`/?${params.toString()}#request-quote`);
+  };
+
+  return (
+    <>
+      <Button
+        type="button"
+        variant="primary"
+        size="sm"
+        onClick={openModal}
+        className="shrink-0"
+      >
+        <ShoppingCart className="h-4 w-4" />
+        <span>Buy Now</span>
+      </Button>
+
+      {isOpen && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-brand-navy/60 p-4 backdrop-blur-xs"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="buy-now-modal-title"
+        >
+          <div className="w-full max-w-lg overflow-hidden rounded-2xl border border-border-subtle bg-white shadow-card-hover">
+            <div className="flex items-center justify-between bg-brand-navy px-6 py-4 text-white">
+              <div>
+                <h3
+                  id="buy-now-modal-title"
+                  className="font-heading text-lg font-bold text-white"
+                >
+                  Select Services — {packageName}
+                </h3>
+                <p className="mt-0.5 text-xs text-slate-300">
+                  Choose the services you want to include in your quote request.
+                </p>
+              </div>
+              <button
+                type="button"
+                aria-label="Close selector"
+                onClick={() => setIsOpen(false)}
+                className="cursor-pointer rounded-full p-1 text-white/80 transition-colors hover:bg-white/15 hover:text-white"
+              >
+                <X className="h-5 w-5" />
+              </button>
+            </div>
+
+            <div className="p-6">
+              <div className="space-y-3">
+                {options.map((opt) => {
+                  const checked = selectedIds.includes(opt.id);
+                  return (
+                    <label
+                      key={opt.id}
+                      className={`flex cursor-pointer items-center justify-between gap-3 rounded-xl border p-4 transition-colors ${
+                        checked
+                          ? "border-brand-accent bg-brand-accent/5"
+                          : "border-border-subtle bg-white hover:bg-surface-slate"
+                      }`}
+                    >
+                      <div className="flex items-center gap-3">
+                        <input
+                          type="checkbox"
+                          checked={checked}
+                          onChange={() => toggleOption(opt.id)}
+                          className="sr-only"
+                        />
+                        <span
+                          className={`flex h-5 w-5 shrink-0 items-center justify-center rounded border transition-colors ${
+                            checked
+                              ? "border-brand-accent bg-brand-accent text-white"
+                              : "border-slate-300 bg-white"
+                          }`}
+                        >
+                          {checked && <Check className="h-3.5 w-3.5" />}
+                        </span>
+                        <span className="text-sm font-semibold text-brand-navy">
+                          {opt.title}
+                        </span>
+                      </div>
+
+                      <span className="text-xs font-medium text-text-muted">
+                        {opt.billingBadge}
+                      </span>
+                    </label>
+                  );
+                })}
+              </div>
+
+              <div className="mt-6 flex items-center justify-end gap-3 border-t border-border-subtle pt-4">
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="md"
+                  onClick={() => setIsOpen(false)}
+                >
+                  Cancel
+                </Button>
+                <Button
+                  type="button"
+                  variant="primary"
+                  size="md"
+                  disabled={selectedIds.length === 0}
+                  onClick={handleProceed}
+                >
+                  Continue to Quote ({selectedIds.length})
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+    </>
+  );
+}

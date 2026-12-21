@@ -19,7 +19,12 @@ export const navigationData: NavigationData = {
       id: "ai-marketing",
       label: "Branding",
       href: "/branding",
-      hasMegaMenu: false,
+      hasMegaMenu: true,
+      items: [
+        { label: "Basic Plan", href: "/branding/basic" },
+        { label: "Premium Plan", href: "/branding/premium" },
+        { label: "Custom Plan", href: "/branding/custom" },
+      ],
     },
     {
       id: "packages",

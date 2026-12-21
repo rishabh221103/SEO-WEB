@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { Award, CheckCircle2, Send } from "lucide-react";
@@ -44,6 +44,27 @@ export function QuoteAndLeadFormsSection() {
       captcha: "",
     },
   });
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const pkg = params.get("package");
+    const selected = params.get("selected");
+    if (pkg || selected) {
+      const lines: string[] = [];
+      if (pkg) lines.push(`Package: ${pkg}`);
+      if (selected) lines.push(`Selected Services: ${selected}`);
+      quoteForm.setValue("message", lines.join("\n"));
+
+      const lower = (selected ?? "").toLowerCase();
+      if (lower === "seo" || lower.startsWith("seo –")) {
+        quoteForm.setValue("service", "SEO");
+      } else if (lower.includes("social media") && !lower.includes(",")) {
+        quoteForm.setValue("service", "Social Media");
+      } else {
+        quoteForm.setValue("service", "Other");
+      }
+    }
+  }, [quoteForm]);
 
   const quickForm = useForm<QuickLeadValues>({
     defaultValues: {

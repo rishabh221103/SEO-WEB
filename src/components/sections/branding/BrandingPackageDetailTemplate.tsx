@@ -14,6 +14,10 @@ import {
 import { Button, Container, SectionHeading } from "@/components/ui";
 import { Breadcrumb } from "@/components/sections/service/Breadcrumb";
 import { FloatingLeadWidgets } from "@/components/sections/service/FloatingLeadWidgets";
+import {
+  BuyNowTrigger,
+  type BuyNowOption,
+} from "@/components/sections/branding/BuyNowTrigger";
 import type {
   BrandingDetailSection,
   BrandingPackageDetailData,
@@ -23,10 +27,14 @@ function DetailSectionBlock({
   section,
   bgClass,
   icon,
+  packageName,
+  buyNowOptions,
 }: {
   section: BrandingDetailSection;
   bgClass: "bg-white" | "bg-surface-slate";
   icon: React.ReactNode;
+  packageName: string;
+  buyNowOptions: BuyNowOption[];
 }) {
   return (
     <section id={section.id} className={`${bgClass} py-14 lg:py-16`}>
@@ -48,15 +56,22 @@ function DetailSectionBlock({
             </div>
           </div>
 
-          <span
-            className={`rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider ${
-              section.billingBadge.includes("One-Time")
-                ? "bg-brand-primary/10 text-brand-primary"
-                : "bg-brand-accent/10 text-brand-accent"
-            }`}
-          >
-            {section.billingBadge}
-          </span>
+          <div className="flex flex-wrap items-center gap-3">
+            <span
+              className={`rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider ${
+                section.billingBadge.includes("One-Time")
+                  ? "bg-brand-primary/10 text-brand-primary"
+                  : "bg-brand-accent/10 text-brand-accent"
+              }`}
+            >
+              {section.billingBadge}
+            </span>
+            <BuyNowTrigger
+              packageName={packageName}
+              options={buyNowOptions}
+              defaultSelectedId={section.id}
+            />
+          </div>
         </div>
 
         {section.intro && (
@@ -123,6 +138,21 @@ export function BrandingPackageDetailTemplate({
     exclusions,
     finalCta,
   } = data;
+
+  const packageName = `${hero.packageLabel} – ${hero.title}`;
+  const allSections = [
+    websiteSection,
+    domainHostingSection,
+    seoSection,
+    smmSection,
+    ...(advertisingSection ? [advertisingSection] : []),
+    supportSection,
+  ];
+  const buyNowOptions: BuyNowOption[] = allSections.map((sec) => ({
+    id: sec.id,
+    title: sec.title,
+    billingBadge: sec.billingBadge,
+  }));
 
   return (
     <>
@@ -203,6 +233,8 @@ export function BrandingPackageDetailTemplate({
         section={websiteSection}
         bgClass="bg-white"
         icon={<Globe className="h-5 w-5" />}
+        packageName={packageName}
+        buyNowOptions={buyNowOptions}
       />
 
       {/* 4. Domain & Web Hosting Section */}
@@ -210,6 +242,8 @@ export function BrandingPackageDetailTemplate({
         section={domainHostingSection}
         bgClass="bg-surface-slate"
         icon={<Server className="h-5 w-5" />}
+        packageName={packageName}
+        buyNowOptions={buyNowOptions}
       />
 
       {/* 5. SEO Services Section */}
@@ -217,6 +251,8 @@ export function BrandingPackageDetailTemplate({
         section={seoSection}
         bgClass="bg-white"
         icon={<Search className="h-5 w-5" />}
+        packageName={packageName}
+        buyNowOptions={buyNowOptions}
       />
 
       {/* 6. Social Media Marketing Section */}
@@ -224,6 +260,8 @@ export function BrandingPackageDetailTemplate({
         section={smmSection}
         bgClass="bg-surface-slate"
         icon={<Share2 className="h-5 w-5" />}
+        packageName={packageName}
+        buyNowOptions={buyNowOptions}
       />
 
       {/* 7. Advertising Section (where applicable) */}
@@ -232,6 +270,8 @@ export function BrandingPackageDetailTemplate({
           section={advertisingSection}
           bgClass="bg-white"
           icon={<Megaphone className="h-5 w-5" />}
+          packageName={packageName}
+          buyNowOptions={buyNowOptions}
         />
       )}
 
@@ -240,6 +280,8 @@ export function BrandingPackageDetailTemplate({
         section={supportSection}
         bgClass={advertisingSection ? "bg-surface-slate" : "bg-white"}
         icon={<Headphones className="h-5 w-5" />}
+        packageName={packageName}
+        buyNowOptions={buyNowOptions}
       />
 
       {/* 9. What's Included / Deliverables Section */}
