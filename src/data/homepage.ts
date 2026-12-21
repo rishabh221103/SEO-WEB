@@ -785,7 +785,6 @@ export const quoteFormData = {
     "PPC",
     "Social Media",
     "Local SEO",
-    "Guest Posting",
     "eCommerce Marketing",
     "Digital Marketing",
     "Other",
