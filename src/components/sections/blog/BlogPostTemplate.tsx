@@ -6,7 +6,7 @@ import { Breadcrumb } from "@/components/sections/service/Breadcrumb";
 import { FloatingLeadWidgets } from "@/components/sections/service/FloatingLeadWidgets";
 import { ProposalForm } from "@/components/sections/service/ProposalForm";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { Badge, Container } from "@/components/ui";
+import { Container } from "@/components/ui";
 import { blogFeaturedLogos, blogPostsList } from "@/data/blog";
 import { siteConfig } from "@/data/siteConfig";
 import type { BlogPost } from "@/types";
@@ -127,7 +127,6 @@ export function BlogPostTemplate({ post }: BlogPostTemplateProps) {
               </div>
 
               <div className="flex flex-wrap items-center gap-4 border-b border-border-subtle pb-5 text-xs font-medium text-text-muted">
-                <Badge variant="accent">{post.category}</Badge>
                 <span className="inline-flex items-center gap-1.5">
                   <Calendar className="h-3.5 w-3.5 text-brand-accent" />
                   {post.date}

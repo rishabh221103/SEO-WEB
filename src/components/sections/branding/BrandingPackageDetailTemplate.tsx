@@ -11,7 +11,7 @@ import {
   Share2,
   ShieldAlert,
 } from "lucide-react";
-import { Badge, Button, Container, SectionHeading } from "@/components/ui";
+import { Button, Container, SectionHeading } from "@/components/ui";
 import { Breadcrumb } from "@/components/sections/service/Breadcrumb";
 import { ServiceFaqSection } from "@/components/sections/service/ServiceFaqSection";
 import { FloatingLeadWidgets } from "@/components/sections/service/FloatingLeadWidgets";
@@ -147,11 +147,6 @@ export function BrandingPackageDetailTemplate({
 
           <div className="grid items-start gap-8 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <div className="mb-4 flex flex-wrap items-center gap-2.5">
-                <Badge variant="primary">{hero.packageLabel}</Badge>
-                {hero.badge && <Badge variant="accent">{hero.badge}</Badge>}
-              </div>
-
               <h1 className="font-heading text-3xl font-extrabold leading-tight text-brand-navy sm:text-4xl lg:text-5xl">
                 {hero.title}
               </h1>

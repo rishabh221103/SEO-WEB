@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { Badge, Container, SectionHeading } from "@/components/ui";
+import { Container, SectionHeading } from "@/components/ui";
 import { comprehensiveServicesData } from "@/data/homepage";
 
 const serviceIcons: Record<string, string> = {
@@ -48,9 +48,6 @@ export function ComprehensiveServicesSection() {
                         alt={service.title}
                         className="h-12 w-12 object-contain"
                       />
-                    )}
-                    {service.featured && (
-                      <Badge variant="accent">AI-Inclusive</Badge>
                     )}
                   </div>
 

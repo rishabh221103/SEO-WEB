@@ -4,7 +4,7 @@ import Link from "next/link";
 import { QuoteAndLeadFormsSection } from "@/components/sections";
 import { Breadcrumb } from "@/components/sections/service/Breadcrumb";
 import { FloatingLeadWidgets } from "@/components/sections/service/FloatingLeadWidgets";
-import { Badge, Container } from "@/components/ui";
+import { Container } from "@/components/ui";
 import { blogPostsList } from "@/data/blog";
 import { siteConfig } from "@/data/siteConfig";
 
@@ -55,7 +55,6 @@ export default function BlogListingPage() {
                   </Link>
 
                   <div className="mt-4 flex items-center gap-2.5">
-                    <Badge variant="accent">{post.category}</Badge>
                     <time className="text-xs text-text-subtle">{post.date}</time>
                   </div>
 

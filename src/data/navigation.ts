@@ -10,45 +10,11 @@ export const navigationData: NavigationData = {
       items: [
         { label: "SEO Services", href: "/services/seo" },
         { label: "PR Services", href: "/services/pr" },
-        {
-          label: "Social Media Marketing Services",
-          href: "/services/social-media-marketing",
-          children: [
-            { label: "Facebook Marketing Services", href: "/services/facebook-marketing" },
-            { label: "Instagram Marketing Services", href: "/services/instagram-marketing" },
-            { label: "LinkedIn Marketing Services", href: "/services/linkedin-marketing" },
-            { label: "Pinterest Marketing Services", href: "/services/pinterest-marketing" },
-          ],
-        },
-        {
-          label: "Pay Per Click Management",
-          href: "/services/ppc-management",
-          children: [
-            { label: "Google Ads Services", href: "/services/google-ads" },
-            { label: "Meta Ads Services", href: "/services/meta-ads" },
-            { label: "Microsoft Ads Services", href: "/services/microsoft-ads" },
-            { label: "LinkedIn Ads Services", href: "/services/linkedin-ads" },
-            { label: "YouTube Ads Services", href: "/services/youtube-ads" },
-            { label: "X Ads Services", href: "/services/x-ads" },
-            { label: "Pinterest Ads Services", href: "/services/pinterest-ads" },
-            { label: "Snapchat Ads Services", href: "/services/snapchat-ads" },
-          ],
-        },
-        {
-          label: "Link Building Services",
-          href: "/services/link-building",
-          children: [
-            { label: "Guest Blogging Services", href: "/services/guest-blogging" },
-          ],
-        },
+        { label: "Social Media Marketing Services", href: "/services/social-media-marketing" },
+        { label: "Pay Per Click Management", href: "/services/ppc-management" },
+        { label: "Link Building Services", href: "/services/link-building" },
         { label: "Reputation Management Services", href: "/services/reputation-management" },
-        {
-          label: "Content Marketing Services",
-          href: "/services/content-marketing",
-          children: [
-            { label: "Content Writing Services", href: "/services/content-writing" },
-          ],
-        },
+        { label: "Content Marketing Services", href: "/services/content-marketing" },
         { label: "App Store Optimization Services", href: "/services/app-store-optimization" },
         { label: "SEO Reseller Services", href: "/services/seo-reseller" },
         { label: "Web Design Services", href: "/services/web-design" },

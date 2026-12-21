@@ -7,7 +7,7 @@ import {
   Minus,
   Phone,
 } from "lucide-react";
-import { Badge, Button, Container, SectionHeading } from "@/components/ui";
+import { Button, Container, SectionHeading } from "@/components/ui";
 import { Breadcrumb } from "@/components/sections/service/Breadcrumb";
 import { ProposalForm } from "@/components/sections/service/ProposalForm";
 import { ServiceFaqSection } from "@/components/sections/service/ServiceFaqSection";
@@ -44,10 +44,6 @@ export default function BrandingPage() {
 
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <Badge variant="accent" className="mb-4">
-                {hero.eyebrow}
-              </Badge>
-
               <h1 className="font-heading text-3xl font-extrabold leading-tight text-brand-navy sm:text-4xl lg:text-5xl">
                 {hero.heading}
               </h1>
@@ -203,7 +199,6 @@ export default function BrandingPage() {
       <section className="bg-surface-slate py-14 lg:py-20">
         <Container>
           <SectionHeading
-            eyebrow={whatsIncluded.eyebrow}
             title={whatsIncluded.heading}
             subtitle={whatsIncluded.subtitle}
             align="center"
@@ -217,7 +212,6 @@ export default function BrandingPage() {
       <section className="bg-white py-14 lg:py-20">
         <Container>
           <SectionHeading
-            eyebrow={comparison.eyebrow}
             title={comparison.heading}
             subtitle={comparison.subtitle}
             align="center"
@@ -308,7 +302,6 @@ export default function BrandingPage() {
       <section className="bg-surface-slate py-14 lg:py-16">
         <Container>
           <SectionHeading
-            eyebrow={importantNotes.eyebrow}
             title={importantNotes.heading}
             subtitle={importantNotes.subtitle}
             align="center"
@@ -349,9 +342,6 @@ export default function BrandingPage() {
         <Container>
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <Badge variant="accent" className="mb-4">
-                {ctaSection.eyebrow}
-              </Badge>
               <h2 className="font-heading text-3xl font-extrabold leading-tight text-white sm:text-4xl">
                 {ctaSection.heading}
               </h2>
