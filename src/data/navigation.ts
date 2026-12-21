@@ -38,9 +38,6 @@ export const navigationData: NavigationData = {
         { label: "Social Media Packages", href: "/packages/social-media" },
         { label: "Ecommerce SEO Packages", href: "/packages/ecommerce-seo" },
         { label: "Local SEO Packages", href: "/packages/local-seo" },
-        { label: "Guest Posting Packages", href: "/packages/guest-posting" },
-        { label: "Link Building Packages", href: "/packages/link-building" },
-        { label: "App Store Optimization Packages", href: "/packages/aso" },
       ],
     },
     {
@@ -111,9 +108,6 @@ export const navigationData: NavigationData = {
         { label: "Social Media Packages", href: "/packages/social-media" },
         { label: "Ecommerce SEO Packages", href: "/packages/ecommerce-seo" },
         { label: "Local SEO Packages", href: "/packages/local-seo" },
-        { label: "Guest Posting Packages", href: "/packages/guest-posting" },
-        { label: "Link Building Packages", href: "/packages/link-building" },
-        { label: "App Store Optimization Packages", href: "/packages/aso" },
       ],
     },
     {
