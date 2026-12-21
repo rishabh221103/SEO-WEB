@@ -1,36 +1,119 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SEO-WEB — Digital Marketing, SEO & Branding Agency Website
+
+A full-service **SEO, Digital Marketing & All-in-One Business Branding** agency website built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
+
+All copy, navigation trees, service catalogs, package tiers, testimonials, and blog content are stored in centralized TypeScript data modules under `src/data/` so content can be maintained or swapped without modifying UI components.
+
+---
+
+## Tech Stack
+
+| Category | Technology | Version |
+| :--- | :--- | :--- |
+| **Framework** | Next.js (App Router, Turbopack, Cache Components) | `16.5.1` |
+| **UI Library** | React & React DOM | `19.3.1` |
+| **Language** | TypeScript (`strict: true`) | `^5` |
+| **Styling** | Tailwind CSS (`@tailwindcss/turbopack`) | `4.3.3` |
+| **Icons** | Lucide React (`lucide-react`) | `^1.89.0` |
+| **Animations** | Framer Motion (`framer-motion`) | `^15.0.2` |
+| **Smooth Scroll** | Lenis (`lenis`) | `^1.3.30` |
+| **Forms & Validation** | React Hook Form (`^7.93.0`) + Zod (`^4.6.7`) | `^7.93.0` / `^4.6.7` |
+| **Linting** | ESLint + `eslint-config-next` | `^10` / `16.5.1` |
+
+For a deeper breakdown of fonts, design tokens, and tooling, see [TECH_STACK.md](./TECH_STACK.md).
+
+---
+
+## Routes & Pages
+
+| Route | Description |
+| :--- | :--- |
+| `/` | Agency homepage (hero, packages, services, client reviews, process, FAQs, blog, quote forms) |
+| `/branding` | All-in-One Business Branding Packages (Basic, Premium, Custom), comparison table, notes, FAQs & quote form |
+| `/branding/basic` | Detailed **Business Starter** package page (Website, Domain & Hosting, SEO, Social Media, Support) |
+| `/branding/premium` | Detailed **Business Growth** package page (Custom Website, Domain & Hosting, Advanced SEO, Social Media, Support) |
+| `/branding/custom` | Detailed **Enterprise Solutions** package page (Custom Web/Software, Infrastructure, Advanced SEO, Omnichannel Marketing) |
+| `/services` | Full services directory |
+| `/services/[slug]` | Dynamic service pages (SEO, Social Media, PPC, Link Building, Content Marketing, ASO, Web Design, etc.) |
+| `/ecommerce-seo-services` | Dedicated eCommerce SEO services page |
+| `/public-relations-services` | Dedicated Public Relations services page |
+| `/packages/seo` | Affordable SEO packages |
+| `/packages/digital-marketing` | Digital marketing packages |
+| `/packages/ppc` | PPC management packages |
+| `/testimonials` | Client testimonials showcase |
+| `/blog` & `/blog/[slug]` | Blog index and individual article pages |
+| `/api/lead` | Lead & proposal form submission API route |
+| `/sitemap.xml` & `/robots.txt` | Generated SEO sitemap and robots directives |
+
+---
+
+## Project Structure
+
+```text
+src/
+├── app/
+│   ├── api/lead/                  # Lead capture API endpoint
+│   ├── blog/                      # Blog index & [slug] pages
+│   ├── branding/                  # Branding packages page & [slug] detail pages (basic, premium, custom)
+│   ├── ecommerce-seo-services/    # Dedicated eCommerce SEO page
+│   ├── packages/                  # SEO, Digital Marketing, and PPC package pages
+│   ├── public-relations-services/ # Dedicated PR services page
+│   ├── services/                  # Services index & [slug] pages
+│   ├── testimonials/              # Client testimonials page
+│   ├── globals.css                # Tailwind v4 @theme tokens, fonts, and base styles
+│   ├── layout.tsx                 # Root layout, fonts, Header, Footer, SmoothScroll
+│   ├── page.tsx                   # Homepage
+│   ├── robots.ts                  # robots.txt generator
+│   └── sitemap.ts                 # sitemap.xml generator
+├── components/
+│   ├── layout/                    # Header, MegaMenu, Footer, SmoothScroll
+│   ├── sections/                  # Homepage, branding/, package/, service/, and blog/ section components
+│   ├── seo/                       # JsonLd structured data component
+│   └── ui/                        # Reusable primitives (Badge, Button, Container, SectionHeading)
+├── data/                          # Centralized copy, navigation, branding packages, services, blog, testimonials
+├── lib/                           # Zod validation schemas & utilities
+└── types/                         # Shared TypeScript interfaces
+```
+
+---
 
 ## Getting Started
 
-First, run the development server:
+1. **Install dependencies:**
+
+```bash
+npm install
+```
+
+2. **Run the development server:**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. **Build for production (includes TypeScript verification):**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+4. **Start the production server:**
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+5. **Run ESLint:**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run lint
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Notes
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Centralized Content:** Update brand info in `src/data/siteConfig.ts`, navigation links in `src/data/navigation.ts`, and Branding package details/pricing in `src/data/branding.ts` and `src/data/brandingDetails.ts`.
+- **Ignored Assets:** Local image directories (`public/images/`) and local reference HTML files are excluded via `.gitignore` and are not tracked in Git.
