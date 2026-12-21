@@ -9,8 +9,6 @@ import {
 } from "lucide-react";
 import { Button, Container, SectionHeading } from "@/components/ui";
 import { Breadcrumb } from "@/components/sections/service/Breadcrumb";
-import { ProposalForm } from "@/components/sections/service/ProposalForm";
-import { ServiceFaqSection } from "@/components/sections/service/ServiceFaqSection";
 import { FloatingLeadWidgets } from "@/components/sections/service/FloatingLeadWidgets";
 import { BrandingWhatsIncluded } from "@/components/sections/branding/BrandingWhatsIncluded";
 import { brandingPageData } from "@/data/branding";
@@ -26,7 +24,6 @@ export default function BrandingPage() {
     whatsIncluded,
     comparison,
     importantNotes,
-    faq,
     ctaSection,
   } = brandingPageData;
 
@@ -42,48 +39,42 @@ export default function BrandingPage() {
             />
           </div>
 
-          <div className="grid items-center gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-7">
-              <h1 className="font-heading text-3xl font-extrabold leading-tight text-brand-navy sm:text-4xl lg:text-5xl">
-                {hero.heading}
-              </h1>
+          <div className="max-w-3xl">
+            <h1 className="font-heading text-3xl font-extrabold leading-tight text-brand-navy sm:text-4xl lg:text-5xl">
+              {hero.heading}
+            </h1>
 
-              <p className="mt-4 text-lg font-medium leading-relaxed text-brand-navy/90 sm:text-xl">
-                {hero.subtitle}
-              </p>
+            <p className="mt-4 text-lg font-medium leading-relaxed text-brand-navy/90 sm:text-xl">
+              {hero.subtitle}
+            </p>
 
-              <p className="mt-4 text-base leading-relaxed text-text-muted">
-                {hero.intro}
-              </p>
+            <p className="mt-4 text-base leading-relaxed text-text-muted">
+              {hero.intro}
+            </p>
 
-              <ul className="mt-6 space-y-2.5">
-                {hero.highlights.map((item) => (
-                  <li
-                    key={item}
-                    className="flex items-center gap-2.5 text-sm font-medium text-brand-navy"
-                  >
-                    <Check className="h-4 w-4 shrink-0 text-brand-success" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="mt-8 flex flex-wrap gap-3">
-                <Button href={hero.primaryCta.href} variant="primary" size="lg">
-                  {hero.primaryCta.label}
-                </Button>
-                <Button
-                  href={hero.secondaryCta.href}
-                  variant="outline"
-                  size="lg"
+            <ul className="mt-6 space-y-2.5">
+              {hero.highlights.map((item) => (
+                <li
+                  key={item}
+                  className="flex items-center gap-2.5 text-sm font-medium text-brand-navy"
                 >
-                  {hero.secondaryCta.label}
-                </Button>
-              </div>
-            </div>
+                  <Check className="h-4 w-4 shrink-0 text-brand-success" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
 
-            <div className="lg:col-span-5">
-              <ProposalForm title={ctaSection.formTitle} />
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Button href={hero.primaryCta.href} variant="primary" size="lg">
+                {hero.primaryCta.label}
+              </Button>
+              <Button
+                href={hero.secondaryCta.href}
+                variant="outline"
+                size="lg"
+              >
+                {hero.secondaryCta.label}
+              </Button>
             </div>
           </div>
         </Container>
@@ -330,57 +321,44 @@ export default function BrandingPage() {
         </Container>
       </section>
 
-      {/* 6. FAQ Section */}
-      <ServiceFaqSection
-        heading={faq.heading}
-        intro={faq.intro}
-        items={faq.items}
-      />
-
-      {/* 7. Contact / Get a Quote CTA */}
+      {/* 6. Contact / Get a Quote CTA */}
       <section id="get-quote" className="bg-brand-navy py-14 text-white lg:py-20">
         <Container>
-          <div className="grid items-center gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-7">
-              <h2 className="font-heading text-3xl font-extrabold leading-tight text-white sm:text-4xl">
-                {ctaSection.heading}
-              </h2>
-              <p className="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
-                {ctaSection.subtitle}
-              </p>
+          <div className="mx-auto max-w-3xl text-center">
+            <h2 className="font-heading text-3xl font-extrabold leading-tight text-white sm:text-4xl">
+              {ctaSection.heading}
+            </h2>
+            <p className="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
+              {ctaSection.subtitle}
+            </p>
 
-              <ul className="mt-6 space-y-3">
-                {ctaSection.benefits.map((benefit) => (
-                  <li
-                    key={benefit}
-                    className="flex items-center gap-2.5 text-sm text-slate-200"
-                  >
-                    <Check className="h-4 w-4 shrink-0 text-brand-success" />
-                    <span>{benefit}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="mt-8 flex flex-wrap gap-6 border-t border-white/15 pt-6 text-sm text-slate-200">
-                <a
-                  href={siteConfig.contact.phoneHref}
-                  className="inline-flex items-center gap-2 font-semibold text-white transition-colors hover:text-brand-accent"
+            <ul className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-3">
+              {ctaSection.benefits.map((benefit) => (
+                <li
+                  key={benefit}
+                  className="flex items-center gap-2 text-sm text-slate-200"
                 >
-                  <Phone className="h-4 w-4 text-brand-accent" />
-                  <span>{siteConfig.contact.phone}</span>
-                </a>
-                <a
-                  href={`mailto:${siteConfig.contact.email}`}
-                  className="inline-flex items-center gap-2 font-semibold text-white transition-colors hover:text-brand-accent"
-                >
-                  <Mail className="h-4 w-4 text-brand-accent" />
-                  <span>{siteConfig.contact.email}</span>
-                </a>
-              </div>
-            </div>
+                  <Check className="h-4 w-4 shrink-0 text-brand-success" />
+                  <span>{benefit}</span>
+                </li>
+              ))}
+            </ul>
 
-            <div className="lg:col-span-5">
-              <ProposalForm title={ctaSection.formTitle} />
+            <div className="mt-8 flex flex-wrap justify-center gap-6 border-t border-white/15 pt-6 text-sm text-slate-200">
+              <a
+                href={siteConfig.contact.phoneHref}
+                className="inline-flex items-center gap-2 font-semibold text-white transition-colors hover:text-brand-accent"
+              >
+                <Phone className="h-4 w-4 text-brand-accent" />
+                <span>{siteConfig.contact.phone}</span>
+              </a>
+              <a
+                href={`mailto:${siteConfig.contact.email}`}
+                className="inline-flex items-center gap-2 font-semibold text-white transition-colors hover:text-brand-accent"
+              >
+                <Mail className="h-4 w-4 text-brand-accent" />
+                <span>{siteConfig.contact.email}</span>
+              </a>
             </div>
           </div>
         </Container>

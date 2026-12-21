@@ -13,7 +13,6 @@ import {
 } from "lucide-react";
 import { Button, Container, SectionHeading } from "@/components/ui";
 import { Breadcrumb } from "@/components/sections/service/Breadcrumb";
-import { ServiceFaqSection } from "@/components/sections/service/ServiceFaqSection";
 import { FloatingLeadWidgets } from "@/components/sections/service/FloatingLeadWidgets";
 import type {
   BrandingDetailSection,
@@ -122,7 +121,6 @@ export function BrandingPackageDetailTemplate({
     whatsIncludedSummary,
     importantConditions,
     exclusions,
-    faq,
     finalCta,
   } = data;
 
@@ -345,14 +343,7 @@ export function BrandingPackageDetailTemplate({
         </Container>
       </section>
 
-      {/* 10. Frequently Asked Questions */}
-      <ServiceFaqSection
-        heading={faq.heading}
-        intro={faq.intro}
-        items={faq.items}
-      />
-
-      {/* 11. Final CTA Section */}
+      {/* 10. Final CTA Section */}
       <section className="bg-brand-navy py-14 text-center text-white lg:py-16">
         <Container className="max-w-3xl">
           <h2 className="font-heading text-3xl font-extrabold text-white sm:text-4xl">

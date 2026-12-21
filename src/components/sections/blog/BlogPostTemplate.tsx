@@ -1,10 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Calendar, Clock, User } from "lucide-react";
-import { QuoteAndLeadFormsSection } from "@/components/sections";
 import { Breadcrumb } from "@/components/sections/service/Breadcrumb";
 import { FloatingLeadWidgets } from "@/components/sections/service/FloatingLeadWidgets";
-import { ProposalForm } from "@/components/sections/service/ProposalForm";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Container } from "@/components/ui";
 import { blogFeaturedLogos, blogPostsList } from "@/data/blog";
@@ -99,11 +97,6 @@ export function BlogPostTemplate({ post }: BlogPostTemplateProps) {
                   ))}
                 </div>
               </div>
-            </div>
-
-            {/* Right Column: Request A Free Audit Card */}
-            <div className="lg:col-span-5 lg:pl-6">
-              <ProposalForm title="Request A Free Audit" />
             </div>
           </div>
         </Container>
@@ -259,8 +252,6 @@ export function BlogPostTemplate({ post }: BlogPostTemplateProps) {
           </div>
         </Container>
       </section>
-
-      <QuoteAndLeadFormsSection />
 
       <FloatingLeadWidgets />
     </main>

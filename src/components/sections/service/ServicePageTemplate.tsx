@@ -1,4 +1,3 @@
-import { QuoteAndLeadFormsSection } from "@/components/sections";
 import type { ServicePageContent } from "@/types";
 import { AwardsRow } from "./AwardsRow";
 import { ClientLogoMarquee } from "./ClientLogoMarquee";
@@ -8,7 +7,6 @@ import { FeatureGrid } from "./FeatureGrid";
 import { FloatingLeadWidgets } from "./FloatingLeadWidgets";
 import { ServiceAccordions } from "./ServiceAccordions";
 import { ServiceBlogSection } from "./ServiceBlogSection";
-import { ServiceFaqSection } from "./ServiceFaqSection";
 import { ServiceHero } from "./ServiceHero";
 import { StatsCounter } from "./StatsCounter";
 import { TestimonialSlider } from "./TestimonialSlider";
@@ -73,12 +71,6 @@ export function ServicePageTemplate({ service }: ServicePageTemplateProps) {
 
       <ServiceAccordions groups={service.accordions} />
 
-      <ServiceFaqSection
-        heading={service.faq.heading}
-        intro={service.faq.intro}
-        items={service.faq.items}
-      />
-
       <ServiceBlogSection
         heading={service.blogSection.heading}
         subtitle={service.blogSection.subtitle}
@@ -86,8 +78,6 @@ export function ServicePageTemplate({ service }: ServicePageTemplateProps) {
         viewMoreHref={service.blogSection.viewMoreHref}
         posts={service.blogSection.posts}
       />
-
-      <QuoteAndLeadFormsSection />
 
       <FloatingLeadWidgets />
     </main>

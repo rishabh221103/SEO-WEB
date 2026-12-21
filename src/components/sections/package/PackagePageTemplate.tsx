@@ -4,14 +4,12 @@ import Link from "next/link";
 import { Check, Minus } from "lucide-react";
 import { Container, SectionHeading } from "@/components/ui";
 import { Breadcrumb } from "@/components/sections/service/Breadcrumb";
-import { ProposalForm } from "@/components/sections/service/ProposalForm";
 import { FeaturedOnStrip } from "@/components/sections/service/FeaturedOnStrip";
 import { ClientLogoMarquee } from "@/components/sections/service/ClientLogoMarquee";
 import { StatsCounter } from "@/components/sections/service/StatsCounter";
 import { WhyChooseUs } from "@/components/sections/service/WhyChooseUs";
 import { AwardsRow } from "@/components/sections/service/AwardsRow";
 import { TestimonialSlider } from "@/components/sections/service/TestimonialSlider";
-import { ServiceFaqSection } from "@/components/sections/service/ServiceFaqSection";
 import { ServiceBlogSection } from "@/components/sections/service/ServiceBlogSection";
 import { FloatingLeadWidgets } from "@/components/sections/service/FloatingLeadWidgets";
 import type {
@@ -119,37 +117,31 @@ export function PackagePageTemplate({ data }: { data: PackagePageData }) {
     <>
       <section className="bg-surface-slate py-10 lg:py-14">
         <Container>
-          <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-7">
-              <Breadcrumb
-                items={data.breadcrumb}
-                currentPath={data.canonicalPath}
-              />
-              <h1 className="font-heading text-3xl font-bold leading-tight text-brand-navy sm:text-4xl lg:text-[42px]">
-                {data.hero.h1}
-              </h1>
-              <p className="mt-5 text-base leading-relaxed text-text-muted sm:text-[17px]">
-                {data.hero.intro}
-              </p>
+          <div className="max-w-3xl">
+            <Breadcrumb
+              items={data.breadcrumb}
+              currentPath={data.canonicalPath}
+            />
+            <h1 className="font-heading text-3xl font-bold leading-tight text-brand-navy sm:text-4xl lg:text-[42px]">
+              {data.hero.h1}
+            </h1>
+            <p className="mt-5 text-base leading-relaxed text-text-muted sm:text-[17px]">
+              {data.hero.intro}
+            </p>
 
-              <div className="mt-7 flex flex-wrap items-center gap-4">
-                <a
-                  href={data.hero.primaryCta.href}
-                  className="inline-flex items-center justify-center rounded-md border border-brand-navy bg-white px-6 py-3 font-heading text-sm font-semibold text-brand-navy transition-colors hover:bg-brand-navy hover:text-white"
-                >
-                  {data.hero.primaryCta.label}
-                </a>
-                <Link
-                  href={data.hero.secondaryCta.href}
-                  className="inline-flex items-center justify-center rounded-md bg-brand-accent px-6 py-3 font-heading text-sm font-semibold text-white shadow-cta transition-colors hover:bg-brand-accent-hover"
-                >
-                  {data.hero.secondaryCta.label}
-                </Link>
-              </div>
-            </div>
-
-            <div className="lg:col-span-5">
-              <ProposalForm title={data.hero.formTitle} />
+            <div className="mt-7 flex flex-wrap items-center gap-4">
+              <a
+                href={data.hero.primaryCta.href}
+                className="inline-flex items-center justify-center rounded-md border border-brand-navy bg-white px-6 py-3 font-heading text-sm font-semibold text-brand-navy transition-colors hover:bg-brand-navy hover:text-white"
+              >
+                {data.hero.primaryCta.label}
+              </a>
+              <Link
+                href={data.hero.secondaryCta.href}
+                className="inline-flex items-center justify-center rounded-md bg-brand-accent px-6 py-3 font-heading text-sm font-semibold text-white shadow-cta transition-colors hover:bg-brand-accent-hover"
+              >
+                {data.hero.secondaryCta.label}
+              </Link>
             </div>
           </div>
         </Container>
@@ -316,12 +308,6 @@ export function PackagePageTemplate({ data }: { data: PackagePageData }) {
         heading={data.testimonials.heading}
         intro={data.testimonials.intro}
         items={data.testimonials.items}
-      />
-
-      <ServiceFaqSection
-        heading={data.faq.heading}
-        intro={data.faq.intro}
-        items={data.faq.items}
       />
 
       <ServiceBlogSection

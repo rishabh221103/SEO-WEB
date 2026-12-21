@@ -1,8 +1,5 @@
 import type { Metadata } from "next";
-import {
-  QuoteAndLeadFormsSection,
-  TestimonialCard,
-} from "@/components/sections";
+import { TestimonialCard } from "@/components/sections";
 import { Breadcrumb } from "@/components/sections/service/Breadcrumb";
 import { FeaturedOnStrip } from "@/components/sections/service/FeaturedOnStrip";
 import { FloatingLeadWidgets } from "@/components/sections/service/FloatingLeadWidgets";
@@ -68,8 +65,6 @@ export default function TestimonialsPage() {
         headingHighlight={ecommerceSeoService.featuredOn.headingHighlight}
         logos={ecommerceSeoService.featuredOn.logos}
       />
-
-      <QuoteAndLeadFormsSection />
 
       <FloatingLeadWidgets />
     </main>

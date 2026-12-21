@@ -1,8 +1,5 @@
 import type { Metadata } from "next";
-import {
-  ComprehensiveServicesSection,
-  QuoteAndLeadFormsSection,
-} from "@/components/sections";
+import { ComprehensiveServicesSection } from "@/components/sections";
 import { Breadcrumb } from "@/components/sections/service/Breadcrumb";
 import { FloatingLeadWidgets } from "@/components/sections/service/FloatingLeadWidgets";
 import { Container } from "@/components/ui";
@@ -41,7 +38,6 @@ export default function ServicesIndexPage() {
       </section>
 
       <ComprehensiveServicesSection />
-      <QuoteAndLeadFormsSection />
       <FloatingLeadWidgets />
     </main>
   );

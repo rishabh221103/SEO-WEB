@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { QuoteAndLeadFormsSection } from "@/components/sections";
 import { Breadcrumb } from "@/components/sections/service/Breadcrumb";
 import { FloatingLeadWidgets } from "@/components/sections/service/FloatingLeadWidgets";
 import { Container } from "@/components/ui";
@@ -87,8 +86,6 @@ export default function BlogListingPage() {
           </div>
         </Container>
       </section>
-
-      <QuoteAndLeadFormsSection />
 
       <FloatingLeadWidgets />
     </main>
