@@ -39,3 +39,37 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# turborepo / build caches
+.turbo/
+/dist/
+
+# logs
+*.log
+
+# os / windows
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# local reference html dumps
+Best SEO Company India.html
+Best SEO Company India_files/
+
+# images
+/public/images/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.avif
+*.svg
+*.ico

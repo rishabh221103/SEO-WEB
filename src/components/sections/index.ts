@@ -1,0 +1,13 @@
+export { HeroSection } from "./HeroSection";
+export { GrowthPackagesSection } from "./GrowthPackagesSection";
+export { ClientsAndStatsSection } from "./ClientsAndStatsSection";
+export { ComprehensiveServicesSection } from "./ComprehensiveServicesSection";
+export { WhyChooseAndAwardsSection } from "./WhyChooseAndAwardsSection";
+export { ClientReviewsSection } from "./ClientReviewsSection";
+export { AdditionalServicesTabsSection } from "./AdditionalServicesTabsSection";
+export { ProcessSection } from "./ProcessSection";
+export { TopReasonsAndCaseStudiesSection } from "./TopReasonsAndCaseStudiesSection";
+export { FaqSection } from "./FaqSection";
+export { BlogResourcesSection } from "./BlogResourcesSection";
+export { QuoteAndLeadFormsSection } from "./QuoteAndLeadFormsSection";
+export { TestimonialCard } from "./TestimonialCard";
