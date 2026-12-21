@@ -34,7 +34,7 @@ export const navigationData: NavigationData = {
       items: [
         { label: "SEO Packages", href: "/packages/seo" },
         { label: "Digital Marketing Packages", href: "/packages/digital-marketing" },
-        { label: "PPC Management Packages", href: "/packages/ppc" },
+        { label: "PPC Management Packages", href: "/packages/ppc-management" },
         { label: "Social Media Packages", href: "/packages/social-media" },
         { label: "Ecommerce SEO Packages", href: "/packages/ecommerce-seo" },
         { label: "Local SEO Packages", href: "/packages/local-seo" },
@@ -107,7 +107,7 @@ export const navigationData: NavigationData = {
       title: "Packages",
       links: [
         { label: "SEO Packages", href: "/packages/seo" },
-        { label: "PPC Management Packages", href: "/packages/ppc" },
+        { label: "PPC Management Packages", href: "/packages/ppc-management" },
         { label: "Social Media Packages", href: "/packages/social-media" },
         { label: "Ecommerce SEO Packages", href: "/packages/ecommerce-seo" },
         { label: "Local SEO Packages", href: "/packages/local-seo" },
