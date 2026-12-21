@@ -58,7 +58,7 @@ export const ppcPackagesData: PackagePageData = {
         billingCycle: "/ month",
         keywordsLimit: "Up to 50 Keywords · 1 Ad Network",
         ctaLabel: "Get Started",
-        ctaHref: "#proposal-form",
+        ctaHref: "/#request-quote",
       },
       {
         id: "ppc-advanced",
@@ -70,7 +70,7 @@ export const ppcPackagesData: PackagePageData = {
         highlighted: true,
         keywordsLimit: "Up to 150 Keywords · 2 Ad Networks",
         ctaLabel: "Get Started",
-        ctaHref: "#proposal-form",
+        ctaHref: "/#request-quote",
       },
       {
         id: "ppc-premium",
@@ -80,7 +80,7 @@ export const ppcPackagesData: PackagePageData = {
         billingCycle: "/ month",
         keywordsLimit: "Up to 350 Keywords · 3 Ad Networks",
         ctaLabel: "Get Started",
-        ctaHref: "#proposal-form",
+        ctaHref: "/#request-quote",
       },
       {
         id: "ppc-supreme",
@@ -90,7 +90,7 @@ export const ppcPackagesData: PackagePageData = {
         billingCycle: "/ month",
         keywordsLimit: "Unlimited Keywords · Omnichannel",
         ctaLabel: "Get Custom Quote",
-        ctaHref: "#proposal-form",
+        ctaHref: "/#request-quote",
       },
     ],
   },

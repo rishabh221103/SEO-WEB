@@ -16,7 +16,7 @@ export function ServiceHero({
 }: ServiceHeroProps) {
   const primaryCta = hero.primaryCta.href.startsWith("/case-studies")
     ? hero.secondaryCta.href === "/testimonials"
-      ? { label: "Get A Free Quote", href: "#proposal-form" }
+      ? { label: "Get A Free Quote", href: "/#request-quote" }
       : { label: "See Testimonials", href: "/testimonials" }
     : hero.primaryCta;
 

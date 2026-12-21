@@ -154,9 +154,9 @@ export const socialMediaDetails: Record<
       subtitle:
         "Choose BASIC – Social Starter (₹2,999/month) or contact us to get started.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Contact Us",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 
@@ -268,9 +268,9 @@ export const socialMediaDetails: Record<
       subtitle:
         "Get started with ₹5,999/month organic social media management across 3 platforms.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Contact Us",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 
@@ -384,9 +384,9 @@ export const socialMediaDetails: Record<
       subtitle:
         "Starting at ₹11,999/month. Contact our team to tailor platforms and deliverables to your brand.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Contact Us",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 };

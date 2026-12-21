@@ -333,9 +333,9 @@ export const digitalMarketingDetails: Record<
       subtitle:
         "Choose Basic – Digital Starter (₹4,999/month) or request a quote to kick off your monthly digital marketing.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Request a Quote",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 
@@ -617,9 +617,9 @@ export const digitalMarketingDetails: Record<
       subtitle:
         "Get started with Premium – Growth Booster (₹9,999/month) or request a tailored proposal.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Request a Quote",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 
@@ -941,9 +941,9 @@ export const digitalMarketingDetails: Record<
       subtitle:
         "Share your business goals and target markets to receive a tailored quotation and monthly roadmap.",
       primaryLabel: "Request a Custom Quote",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Get Started",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 };

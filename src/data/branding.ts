@@ -128,7 +128,7 @@ export const brandingPageData: BrandingPageData = {
     },
     secondaryCta: {
       label: "Request a Custom Quote",
-      href: "#get-quote",
+      href: "/#request-quote",
     },
     highlights: [
       "Website Development + SEO + Social Media",

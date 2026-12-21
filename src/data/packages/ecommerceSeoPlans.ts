@@ -92,7 +92,7 @@ export const ecommerceSeoOverviewData: EcommerceSeoOverviewData = {
     },
     secondaryCta: {
       label: "Contact Us",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
   },
   packages: [
@@ -326,11 +326,11 @@ export const ecommerceSeoOverviewData: EcommerceSeoOverviewData = {
       "Choose Basic, Premium, or Custom E-commerce SEO and start turning searchers into shoppers.",
     primaryCta: {
       label: "Get Started",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
     secondaryCta: {
       label: "Contact Us",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
   },
 };

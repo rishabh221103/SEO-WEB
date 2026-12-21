@@ -96,7 +96,7 @@ export const digitalMarketingOverviewData: DigitalMarketingOverviewData = {
     },
     secondaryCta: {
       label: "Request a Quote",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
   },
   packages: [
@@ -290,11 +290,11 @@ export const digitalMarketingOverviewData: DigitalMarketingOverviewData = {
       "Get started with Basic, Premium, or request a custom digital marketing proposal tailored to your business goals.",
     primaryCta: {
       label: "Get Started",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
     secondaryCta: {
       label: "Request a Quote",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
   },
 };

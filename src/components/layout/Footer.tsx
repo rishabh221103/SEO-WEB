@@ -91,7 +91,7 @@ export function Footer() {
         </div>
 
         {/* Navigation Columns */}
-        <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-6">
+        <div className="grid grid-cols-2 gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {navigationData.footerColumns.map((column) => (
             <div key={column.title} className="space-y-4">
               <h5 className="font-heading text-sm font-bold uppercase tracking-wider text-white">

@@ -32,7 +32,7 @@ export const webDesignService: ServicePageContent = {
     intro:
       "Ranking By SEO offers expert website designing services in India—crafting custom websites with a consistent brand identity. Because over 75% of online users judge credibility by design, our team builds user-friendly interfaces featuring sleek aesthetics, responsive layouts, and seamless navigation.",
     primaryCta: { label: "See Case Studies", href: "/case-studies" },
-    secondaryCta: { label: "Contact Us", href: "#proposal-form" },
+    secondaryCta: { label: "Contact Us", href: "/#request-quote" },
     formTitle: "Request A Free Proposal",
   },
   featuredOn: {

@@ -298,9 +298,9 @@ export const ppcManagementDetails: Record<
       subtitle:
         "Get started with Basic – PPC Starter (₹3,999/month) or request a custom quote.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Request a Quote",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 
@@ -550,9 +550,9 @@ export const ppcManagementDetails: Record<
       subtitle:
         "Get started with Premium – PPC Growth (₹7,999/month) or request a tailored quote.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Request a Quote",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 
@@ -798,9 +798,9 @@ export const ppcManagementDetails: Record<
       subtitle:
         "Share your target markets and advertising goals to receive a tailored Google Ads roadmap and quotation.",
       primaryLabel: "Request a Custom Quote",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Get Started",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 };

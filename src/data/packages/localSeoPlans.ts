@@ -91,7 +91,7 @@ export const localSeoOverviewData: LocalSeoOverviewData = {
     },
     secondaryCta: {
       label: "Contact Us",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
   },
   packages: [
@@ -307,11 +307,11 @@ export const localSeoOverviewData: LocalSeoOverviewData = {
       "Choose Basic, Premium, or Custom Local SEO to strengthen your Google Search and Google Maps presence.",
     primaryCta: {
       label: "Get Started",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
     secondaryCta: {
       label: "Contact Us",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
   },
 };

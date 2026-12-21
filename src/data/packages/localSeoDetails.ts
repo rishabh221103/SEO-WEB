@@ -200,9 +200,9 @@ export const localSeoDetails: Record<LocalSeoSlug, LocalSeoDetailData> = {
       subtitle:
         "Get started with BASIC – Local SEO Starter (₹2,999/month) or contact our team.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Contact Us",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 
@@ -369,9 +369,9 @@ export const localSeoDetails: Record<LocalSeoSlug, LocalSeoDetailData> = {
       subtitle:
         "Choose PREMIUM – Local SEO Growth (₹5,999/month) or contact us to get started.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Contact Us",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 
@@ -539,9 +539,9 @@ export const localSeoDetails: Record<LocalSeoSlug, LocalSeoDetailData> = {
       subtitle:
         "Starting at ₹11,999/month. Contact our team for a customized multi-location Local SEO proposal.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Contact Us",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 };

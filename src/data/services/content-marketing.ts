@@ -32,7 +32,7 @@ export const contentMarketingService: ServicePageContent = {
     intro:
       "Ranking By SEO is a premier content marketing agency in India. Our strategic content creation and promotion efforts expand your brand presence online through custom content roadmaps, persuasive copywriting, and SEO-aligned storytelling that resonates with your target audience.",
     primaryCta: { label: "See Case Studies", href: "/case-studies" },
-    secondaryCta: { label: "Contact Us", href: "#proposal-form" },
+    secondaryCta: { label: "Contact Us", href: "/#request-quote" },
     formTitle: "Request A Free Proposal",
   },
   featuredOn: {

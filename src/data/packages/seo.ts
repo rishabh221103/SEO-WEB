@@ -81,7 +81,7 @@ export const affordableSeoPackagesData = {
         billingCycle: "/ month",
         keywordsLimit: "Up to 25 Keywords",
         ctaLabel: "Get Started",
-        ctaHref: "#proposal-form",
+        ctaHref: "/#request-quote",
       },
       {
         id: "advanced",
@@ -93,7 +93,7 @@ export const affordableSeoPackagesData = {
         highlighted: true,
         keywordsLimit: "Up to 50 Keywords",
         ctaLabel: "Get Started",
-        ctaHref: "#proposal-form",
+        ctaHref: "/#request-quote",
       },
       {
         id: "premium",
@@ -103,7 +103,7 @@ export const affordableSeoPackagesData = {
         billingCycle: "/ month",
         keywordsLimit: "Up to 100 Keywords",
         ctaLabel: "Get Started",
-        ctaHref: "#proposal-form",
+        ctaHref: "/#request-quote",
       },
       {
         id: "supreme",
@@ -113,7 +113,7 @@ export const affordableSeoPackagesData = {
         billingCycle: "/ month",
         keywordsLimit: "150+ Keywords",
         ctaLabel: "Get Custom Quote",
-        ctaHref: "#proposal-form",
+        ctaHref: "/#request-quote",
       },
     ] satisfies SeoPackageTier[],
     categories: [

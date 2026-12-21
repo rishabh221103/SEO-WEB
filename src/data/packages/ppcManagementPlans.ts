@@ -97,7 +97,7 @@ export const ppcManagementOverviewData: PpcManagementOverviewData = {
     },
     secondaryCta: {
       label: "Request a Quote",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
   },
   packages: [
@@ -301,11 +301,11 @@ export const ppcManagementOverviewData: PpcManagementOverviewData = {
       "Select Basic, Premium, or request a custom PPC strategy tailored to your target market and budget.",
     primaryCta: {
       label: "Get Started",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
     secondaryCta: {
       label: "Request a Quote",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
   },
 };

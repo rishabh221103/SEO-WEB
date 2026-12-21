@@ -99,11 +99,11 @@ export const brandingPackageDetails: Record<
       ],
       primaryCta: {
         label: "Get Started",
-        href: "/branding?package=Basic+%E2%80%93+Business+Starter#get-quote",
+        href: "/#request-quote",
       },
       secondaryCta: {
         label: "Request a Quote",
-        href: "/branding?package=Basic+%E2%80%93+Business+Starter+Quote#get-quote",
+        href: "/#request-quote",
       },
     },
     websiteSection: {
@@ -412,11 +412,11 @@ export const brandingPackageDetails: Record<
         "Get started with the Basic – Business Starter package or request a tailored quote for your business.",
       primaryCta: {
         label: "Get Started",
-        href: "/branding?package=Basic+%E2%80%93+Business+Starter#get-quote",
+        href: "/#request-quote",
       },
       secondaryCta: {
         label: "Request a Quote",
-        href: "/branding?package=Basic+%E2%80%93+Business+Starter+Quote#get-quote",
+        href: "/#request-quote",
       },
     },
   },
@@ -449,11 +449,11 @@ export const brandingPackageDetails: Record<
       ],
       primaryCta: {
         label: "Get Started",
-        href: "/branding?package=Premium+%E2%80%93+Business+Growth#get-quote",
+        href: "/#request-quote",
       },
       secondaryCta: {
         label: "Request a Quote",
-        href: "/branding?package=Premium+%E2%80%93+Business+Growth+Quote#get-quote",
+        href: "/#request-quote",
       },
     },
     websiteSection: {
@@ -787,11 +787,11 @@ export const brandingPackageDetails: Record<
         "Ready to combine a custom 12-page website, monthly SEO, and 3-platform social media? Reach out to get started.",
       primaryCta: {
         label: "Get Started",
-        href: "/branding?package=Premium+%E2%80%93+Business+Growth#get-quote",
+        href: "/#request-quote",
       },
       secondaryCta: {
         label: "Request a Quote",
-        href: "/branding?package=Premium+%E2%80%93+Business+Growth+Quote#get-quote",
+        href: "/#request-quote",
       },
     },
   },
@@ -825,7 +825,7 @@ export const brandingPackageDetails: Record<
       ],
       primaryCta: {
         label: "Request a Custom Quote",
-        href: "/branding?package=Custom+%E2%80%93+Enterprise+Solutions#get-quote",
+        href: "/#request-quote",
       },
     },
     websiteSection: {
@@ -1186,7 +1186,7 @@ export const brandingPackageDetails: Record<
         "Share your goals and technical requirements with our team to receive a tailored roadmap, timeline, and custom quote.",
       primaryCta: {
         label: "Request a Custom Quote",
-        href: "/branding?package=Custom+%E2%80%93+Enterprise+Solutions#get-quote",
+        href: "/#request-quote",
       },
     },
   },

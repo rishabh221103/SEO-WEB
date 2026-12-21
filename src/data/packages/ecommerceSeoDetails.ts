@@ -223,9 +223,9 @@ export const ecommerceSeoDetails: Record<
       subtitle:
         "Choose BASIC – E-commerce SEO Starter (₹4,999/month) or contact us to get started.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Contact Us",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 
@@ -418,9 +418,9 @@ export const ecommerceSeoDetails: Record<
       subtitle:
         "Choose PREMIUM – E-commerce SEO Growth (₹9,999/month) or contact us to get started.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Contact Us",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 
@@ -612,9 +612,9 @@ export const ecommerceSeoDetails: Record<
       subtitle:
         "Starting at ₹19,999/month. Contact our team for a custom catalog SEO proposal.",
       primaryLabel: "Get Started",
-      primaryHref: "/#contact-quote",
+      primaryHref: "/#request-quote",
       secondaryLabel: "Contact Us",
-      secondaryHref: "/#contact-quote",
+      secondaryHref: "/#request-quote",
     },
   },
 };

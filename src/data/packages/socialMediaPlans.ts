@@ -91,7 +91,7 @@ export const socialMediaOverviewData: SocialMediaOverviewData = {
     },
     secondaryCta: {
       label: "Contact Us",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
   },
   packages: [
@@ -274,11 +274,11 @@ export const socialMediaOverviewData: SocialMediaOverviewData = {
       "Choose Basic, Premium, or Custom Social Media Pro and let our team handle your monthly content and publishing.",
     primaryCta: {
       label: "Get Started",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
     secondaryCta: {
       label: "Contact Us",
-      href: "/#contact-quote",
+      href: "/#request-quote",
     },
   },
 };

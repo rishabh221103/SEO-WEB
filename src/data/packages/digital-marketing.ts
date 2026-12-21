@@ -60,7 +60,7 @@ export const digitalMarketingPackagesData: PackagePageData = {
         billingCycle: "/ month",
         keywordsLimit: "SEO (50 Keywords) + SMO + PPC Setup",
         ctaLabel: "Get Started",
-        ctaHref: "#proposal-form",
+        ctaHref: "/#request-quote",
       },
       {
         id: "dm-advanced",
@@ -72,7 +72,7 @@ export const digitalMarketingPackagesData: PackagePageData = {
         highlighted: true,
         keywordsLimit: "SEO (80 Keywords) + SMM + Google/Meta Ads",
         ctaLabel: "Get Started",
-        ctaHref: "#proposal-form",
+        ctaHref: "/#request-quote",
       },
       {
         id: "dm-premium",
@@ -82,7 +82,7 @@ export const digitalMarketingPackagesData: PackagePageData = {
         billingCycle: "/ month",
         keywordsLimit: "SEO (120 Keywords) + Full SMM + PPC + CRO",
         ctaLabel: "Get Started",
-        ctaHref: "#proposal-form",
+        ctaHref: "/#request-quote",
       },
       {
         id: "dm-supreme",
@@ -92,7 +92,7 @@ export const digitalMarketingPackagesData: PackagePageData = {
         billingCycle: "/ month",
         keywordsLimit: "200+ Keywords + Full-Funnel Paid & AI SEO",
         ctaLabel: "Get Custom Quote",
-        ctaHref: "#proposal-form",
+        ctaHref: "/#request-quote",
       },
     ],
   },
