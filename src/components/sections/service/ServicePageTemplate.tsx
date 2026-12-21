@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { ServicePageContent } from "@/types";
 import { AwardsRow } from "./AwardsRow";
 import { ClientLogoMarquee } from "./ClientLogoMarquee";
@@ -6,7 +7,6 @@ import { FeaturedOnStrip } from "./FeaturedOnStrip";
 import { FeatureGrid } from "./FeatureGrid";
 import { FloatingLeadWidgets } from "./FloatingLeadWidgets";
 import { ServiceAccordions } from "./ServiceAccordions";
-import { ServiceBlogSection } from "./ServiceBlogSection";
 import { ServiceHero } from "./ServiceHero";
 import { StatsCounter } from "./StatsCounter";
 import { TestimonialSlider } from "./TestimonialSlider";
@@ -14,9 +14,13 @@ import { WhyChooseUs } from "./WhyChooseUs";
 
 export interface ServicePageTemplateProps {
   service: ServicePageContent;
+  children?: ReactNode;
 }
 
-export function ServicePageTemplate({ service }: ServicePageTemplateProps) {
+export function ServicePageTemplate({
+  service,
+  children,
+}: ServicePageTemplateProps) {
   return (
     <main className="flex-1">
       <ServiceHero
@@ -71,13 +75,7 @@ export function ServicePageTemplate({ service }: ServicePageTemplateProps) {
 
       <ServiceAccordions groups={service.accordions} />
 
-      <ServiceBlogSection
-        heading={service.blogSection.heading}
-        subtitle={service.blogSection.subtitle}
-        viewMoreLabel={service.blogSection.viewMoreLabel}
-        viewMoreHref={service.blogSection.viewMoreHref}
-        posts={service.blogSection.posts}
-      />
+      {children}
 
       <FloatingLeadWidgets />
     </main>

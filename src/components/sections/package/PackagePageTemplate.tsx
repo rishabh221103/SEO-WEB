@@ -10,7 +10,6 @@ import { StatsCounter } from "@/components/sections/service/StatsCounter";
 import { WhyChooseUs } from "@/components/sections/service/WhyChooseUs";
 import { AwardsRow } from "@/components/sections/service/AwardsRow";
 import { TestimonialSlider } from "@/components/sections/service/TestimonialSlider";
-import { ServiceBlogSection } from "@/components/sections/service/ServiceBlogSection";
 import { FloatingLeadWidgets } from "@/components/sections/service/FloatingLeadWidgets";
 import type {
   BreadcrumbItem,
@@ -308,14 +307,6 @@ export function PackagePageTemplate({ data }: { data: PackagePageData }) {
         heading={data.testimonials.heading}
         intro={data.testimonials.intro}
         items={data.testimonials.items}
-      />
-
-      <ServiceBlogSection
-        heading={data.blogSection.heading}
-        subtitle={data.blogSection.subtitle}
-        viewMoreLabel={data.blogSection.viewMoreLabel}
-        viewMoreHref={data.blogSection.viewMoreHref}
-        posts={data.blogSection.posts}
       />
 
       <FloatingLeadWidgets />

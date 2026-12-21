@@ -1,6 +1,5 @@
 import {
   AdditionalServicesTabsSection,
-  BlogResourcesSection,
   ClientReviewsSection,
   ClientsAndStatsSection,
   ComprehensiveServicesSection,
@@ -26,7 +25,6 @@ export default function HomePage() {
       <ProcessSection />
       <TopReasonsAndCaseStudiesSection />
       <FaqSection />
-      <BlogResourcesSection />
       <QuoteAndLeadFormsSection />
     </main>
   );

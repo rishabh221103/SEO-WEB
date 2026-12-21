@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ServicePageTemplate } from "@/components/sections/service/ServicePageTemplate";
+import { WebDesignExpandedSections } from "@/components/sections/service/WebDesignExpandedSections";
 import { allServices, getServiceBySlug } from "@/data/services";
 import { siteConfig } from "@/data/siteConfig";
 
@@ -37,5 +38,9 @@ export default async function ServiceDetailPage({ params }: ServiceRouteProps) {
     notFound();
   }
 
-  return <ServicePageTemplate service={service} />;
+  return (
+    <ServicePageTemplate service={service}>
+      {service.slug === "web-design" && <WebDesignExpandedSections />}
+    </ServicePageTemplate>
+  );
 }
