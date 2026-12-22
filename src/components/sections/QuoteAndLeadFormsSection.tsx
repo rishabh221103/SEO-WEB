@@ -33,6 +33,10 @@ type QuickLeadValues = z.infer<typeof quickLeadSchema>;
 export function QuoteAndLeadFormsSection() {
   const [quoteSubmitted, setQuoteSubmitted] = useState(false);
   const [quickSubmitted, setQuickSubmitted] = useState(false);
+  const [quoteSubmitting, setQuoteSubmitting] = useState(false);
+  const [quickSubmitting, setQuickSubmitting] = useState(false);
+  const [quoteError, setQuoteError] = useState<string | null>(null);
+  const [quickError, setQuickError] = useState<string | null>(null);
 
   const quoteForm = useForm<QuoteFormValues>({
     defaultValues: {
@@ -76,7 +80,8 @@ export function QuoteAndLeadFormsSection() {
     },
   });
 
-  const onQuoteSubmit = (values: QuoteFormValues) => {
+  const onQuoteSubmit = async (values: QuoteFormValues) => {
+    setQuoteError(null);
     const parsed = quoteSchema.safeParse(values);
     if (!parsed.success) {
       for (const issue of parsed.error.issues) {
@@ -85,11 +90,37 @@ export function QuoteAndLeadFormsSection() {
       }
       return;
     }
-    setQuoteSubmitted(true);
-    quoteForm.reset();
+
+    setQuoteSubmitting(true);
+    try {
+      const response = await fetch("/api/lead", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          formType: "quote",
+          name: parsed.data.name,
+          email: parsed.data.email,
+          phone: parsed.data.phone,
+          service: parsed.data.service,
+          message: parsed.data.message,
+        }),
+      });
+      const data = await response.json();
+      if (!response.ok || !data.ok) {
+        setQuoteError(data.error || "Failed to send request. Please try again.");
+        return;
+      }
+      setQuoteSubmitted(true);
+      quoteForm.reset();
+    } catch {
+      setQuoteError("Network error. Please try again.");
+    } finally {
+      setQuoteSubmitting(false);
+    }
   };
 
-  const onQuickSubmit = (values: QuickLeadValues) => {
+  const onQuickSubmit = async (values: QuickLeadValues) => {
+    setQuickError(null);
     const parsed = quickLeadSchema.safeParse(values);
     if (!parsed.success) {
       for (const issue of parsed.error.issues) {
@@ -98,8 +129,33 @@ export function QuoteAndLeadFormsSection() {
       }
       return;
     }
-    setQuickSubmitted(true);
-    quickForm.reset();
+
+    setQuickSubmitting(true);
+    try {
+      const response = await fetch("/api/lead", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          formType: "popup",
+          name: parsed.data.name,
+          email: parsed.data.email,
+          phone: parsed.data.phone,
+          website: parsed.data.url,
+          message: parsed.data.message,
+        }),
+      });
+      const data = await response.json();
+      if (!response.ok || !data.ok) {
+        setQuickError(data.error || "Failed to send request. Please try again.");
+        return;
+      }
+      setQuickSubmitted(true);
+      quickForm.reset();
+    } catch {
+      setQuickError("Network error. Please try again.");
+    } finally {
+      setQuickSubmitting(false);
+    }
   };
 
   return (
@@ -239,9 +295,20 @@ export function QuoteAndLeadFormsSection() {
                     )}
                   </div>
 
-                  <div className="flex items-end">
-                    <Button type="submit" variant="primary" size="lg" fullWidth>
-                      {quoteFormData.submitLabel}
+                  <div className="flex flex-col justify-end gap-2">
+                    {quoteError && (
+                      <p className="text-xs font-medium text-red-600">
+                        {quoteError}
+                      </p>
+                    )}
+                    <Button
+                      type="submit"
+                      variant="primary"
+                      size="lg"
+                      fullWidth
+                      disabled={quoteSubmitting}
+                    >
+                      {quoteSubmitting ? "Sending..." : quoteFormData.submitLabel}
                       <Send className="h-4 w-4" />
                     </Button>
                   </div>
@@ -296,13 +363,19 @@ export function QuoteAndLeadFormsSection() {
                 />
                 <button
                   type="submit"
-                  className="h-11 cursor-pointer rounded-lg bg-brand-navy px-5 font-heading text-sm font-bold text-white transition-colors hover:bg-slate-900"
+                  disabled={quickSubmitting}
+                  className="h-11 cursor-pointer rounded-lg bg-brand-navy px-5 font-heading text-sm font-bold text-white transition-colors hover:bg-slate-900 disabled:opacity-60"
                 >
-                  {quoteFormData.bottomSubmitLabel}
+                  {quickSubmitting ? "Sending..." : quoteFormData.bottomSubmitLabel}
                 </button>
               </form>
             )}
           </div>
+          {quickError && (
+            <p className="mt-3 text-right text-xs font-medium text-white">
+              {quickError}
+            </p>
+          )}
         </Container>
       </section>
     </>
