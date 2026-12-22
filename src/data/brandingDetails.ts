@@ -27,6 +27,7 @@ export interface BrandingPackageDetailData {
   hero: {
     badge?: string;
     title: string;
+    displayPrice?: string;
     packageLabel: string;
     description: string;
     overviewNote?: string;
@@ -89,6 +90,7 @@ export const brandingPackageDetails: Record<
     hero: {
       packageLabel: "Basic Package",
       title: "Business Starter",
+      displayPrice: "₹15,000",
       description:
         "Ideal for new businesses, startups, and local brands looking to establish a professional online presence.",
       highlights: [
@@ -439,6 +441,7 @@ export const brandingPackageDetails: Record<
       badge: "Most Popular",
       packageLabel: "Premium Package",
       title: "Business Growth",
+      displayPrice: "₹25,000",
       description:
         "Built for growing businesses that want to improve search rankings, increase brand visibility, attract more customers, and generate qualified leads.",
       highlights: [
@@ -813,6 +816,7 @@ export const brandingPackageDetails: Record<
     hero: {
       packageLabel: "Custom Package",
       title: "Enterprise Solutions",
+      displayPrice: "₹40,000",
       description:
         "Tailored digital solutions for businesses that require advanced software, comprehensive marketing strategies, and scalable digital infrastructure.",
       overviewNote:
