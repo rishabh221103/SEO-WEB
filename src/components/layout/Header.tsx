@@ -64,27 +64,46 @@ export function Header() {
               >
                 {item.hasMegaMenu ? (
                   <>
-                    <button
-                      type="button"
-                      aria-expanded={isOpen}
-                      onClick={() =>
-                        setActiveMenuId((prev) =>
-                          prev === item.id ? null : item.id
-                        )
-                      }
-                      className={`inline-flex items-center gap-1 px-3 py-2 text-[15px] font-medium transition-colors ${
-                        isOpen
-                          ? "text-brand-accent"
-                          : "text-brand-navy hover:text-brand-accent"
-                      }`}
-                    >
-                      <span>{item.label}</span>
-                      <ChevronDown
-                        className={`h-4 w-4 text-text-subtle transition-transform duration-150 ${
-                          isOpen ? "rotate-180 text-brand-accent" : ""
+                    {item.href === "/branding" ? (
+                      <Link
+                        href={item.href}
+                        onClick={() => setActiveMenuId(null)}
+                        className={`inline-flex items-center gap-1 px-3 py-2 text-[15px] font-medium transition-colors ${
+                          isOpen
+                            ? "text-brand-accent"
+                            : "text-brand-navy hover:text-brand-accent"
                         }`}
-                      />
-                    </button>
+                      >
+                        <span>{item.label}</span>
+                        <ChevronDown
+                          className={`h-4 w-4 text-text-subtle transition-transform duration-150 ${
+                            isOpen ? "rotate-180 text-brand-accent" : ""
+                          }`}
+                        />
+                      </Link>
+                    ) : (
+                      <button
+                        type="button"
+                        aria-expanded={isOpen}
+                        onClick={() =>
+                          setActiveMenuId((prev) =>
+                            prev === item.id ? null : item.id
+                          )
+                        }
+                        className={`inline-flex items-center gap-1 px-3 py-2 text-[15px] font-medium transition-colors ${
+                          isOpen
+                            ? "text-brand-accent"
+                            : "text-brand-navy hover:text-brand-accent"
+                        }`}
+                      >
+                        <span>{item.label}</span>
+                        <ChevronDown
+                          className={`h-4 w-4 text-text-subtle transition-transform duration-150 ${
+                            isOpen ? "rotate-180 text-brand-accent" : ""
+                          }`}
+                        />
+                      </button>
+                    )}
                     <MegaMenu
                       item={item}
                       isOpen={isOpen}

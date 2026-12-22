@@ -29,12 +29,14 @@ function DetailSectionBlock({
   icon,
   packageName,
   buyNowOptions,
+  showBuyNow = false,
 }: {
   section: BrandingDetailSection;
   bgClass: "bg-white" | "bg-surface-slate";
   icon: React.ReactNode;
   packageName: string;
   buyNowOptions: BuyNowOption[];
+  showBuyNow?: boolean;
 }) {
   return (
     <section id={section.id} className={`${bgClass} py-14 lg:py-16`}>
@@ -66,11 +68,13 @@ function DetailSectionBlock({
             >
               {section.billingBadge}
             </span>
-            <BuyNowTrigger
-              packageName={packageName}
-              options={buyNowOptions}
-              defaultSelectedId={section.id}
-            />
+            {showBuyNow && (
+              <BuyNowTrigger
+                packageName={packageName}
+                options={buyNowOptions}
+                defaultSelectedId={section.id}
+              />
+            )}
           </div>
         </div>
 
@@ -235,6 +239,7 @@ export function BrandingPackageDetailTemplate({
         icon={<Globe className="h-5 w-5" />}
         packageName={packageName}
         buyNowOptions={buyNowOptions}
+        showBuyNow
       />
 
       {/* 4. Domain & Web Hosting Section */}

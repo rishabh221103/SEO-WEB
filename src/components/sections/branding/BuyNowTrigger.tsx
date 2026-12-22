@@ -77,15 +77,15 @@ export function BuyNowTrigger({
           aria-labelledby="buy-now-modal-title"
         >
           <div className="w-full max-w-lg overflow-hidden rounded-2xl border border-border-subtle bg-white shadow-card-hover">
-            <div className="flex items-center justify-between bg-brand-navy px-6 py-4 text-white">
+            <div className="flex items-center justify-between border-b border-border-subtle bg-white px-6 py-4">
               <div>
                 <h3
                   id="buy-now-modal-title"
-                  className="font-heading text-lg font-bold text-white"
+                  className="text-lg font-normal text-brand-navy"
                 >
                   Select Services — {packageName}
                 </h3>
-                <p className="mt-0.5 text-xs text-slate-300">
+                <p className="mt-0.5 text-xs text-text-muted">
                   Choose the services you want to include in your quote request.
                 </p>
               </div>
@@ -93,7 +93,7 @@ export function BuyNowTrigger({
                 type="button"
                 aria-label="Close selector"
                 onClick={() => setIsOpen(false)}
-                className="cursor-pointer rounded-full p-1 text-white/80 transition-colors hover:bg-white/15 hover:text-white"
+                className="cursor-pointer rounded-full p-1 text-text-muted transition-colors hover:bg-surface-slate hover:text-brand-navy"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -120,15 +120,15 @@ export function BuyNowTrigger({
                           className="sr-only"
                         />
                         <span
-                          className={`flex h-5 w-5 shrink-0 items-center justify-center rounded border transition-colors ${
+                          className={`flex h-5 w-5 shrink-0 items-center justify-center rounded border-2 border-brand-accent transition-colors ${
                             checked
-                              ? "border-brand-accent bg-brand-accent text-white"
-                              : "border-slate-300 bg-white"
+                              ? "bg-brand-accent text-white"
+                              : "bg-white"
                           }`}
                         >
                           {checked && <Check className="h-3.5 w-3.5" />}
                         </span>
-                        <span className="text-sm font-semibold text-brand-navy">
+                        <span className="text-sm font-normal text-brand-navy">
                           {opt.title}
                         </span>
                       </div>
