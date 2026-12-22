@@ -13,6 +13,7 @@ export interface BrandingPackageTier {
   tagline: string;
   badge?: string;
   isPopular?: boolean;
+  displayPrice?: string;
   /**
    * Configurable pricing fields.
    * Leave `oneTimePrice` / `monthlyPrice` as `null` until exact prices are finalized,
@@ -147,6 +148,7 @@ export const brandingPageData: BrandingPageData = {
     {
       id: "basic",
       name: "Basic – Business Starter",
+      displayPrice: "₹15,000",
       tagline:
         "Ideal for new businesses and local brands launching a credible digital footprint.",
       pricing: {
@@ -234,6 +236,7 @@ export const brandingPageData: BrandingPageData = {
     {
       id: "premium",
       name: "Premium – Business Growth",
+      displayPrice: "₹25,000",
       tagline:
         "Built for growing businesses ready to scale organic rankings, content, and paid reach.",
       badge: "Most Popular",
@@ -333,6 +336,7 @@ export const brandingPageData: BrandingPageData = {
     {
       id: "custom",
       name: "Custom – Enterprise Solutions",
+      displayPrice: "₹40,000",
       tagline:
         "Tailored software, full-funnel SEO, multi-platform social, and omnichannel paid acquisition.",
       pricing: {

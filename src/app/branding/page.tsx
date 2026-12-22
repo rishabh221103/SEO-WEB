@@ -112,9 +112,16 @@ export default function BrandingPage() {
                 )}
 
                 <div>
-                  <h3 className="font-heading text-xl font-bold text-brand-navy">
-                    {pkg.name}
-                  </h3>
+                  <div className="flex items-start justify-between gap-3">
+                    <h3 className="font-heading text-xl font-bold text-brand-navy">
+                      {pkg.name}
+                    </h3>
+                    {pkg.displayPrice && (
+                      <span className="shrink-0 font-heading text-lg font-extrabold text-brand-accent">
+                        {pkg.displayPrice}
+                      </span>
+                    )}
+                  </div>
                   <p className="mt-2 text-sm leading-relaxed text-text-muted">
                     {pkg.tagline}
                   </p>
