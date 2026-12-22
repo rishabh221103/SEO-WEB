@@ -93,15 +93,6 @@ export const growthPackagesData = {
       ctaLabel: "Select Plan",
       href: "/packages/local-seo",
     },
-    {
-      id: "aso-packages",
-      eyebrow: "ASO PACKAGES",
-      title: "I Want Brand Promotion",
-      description:
-        "Strengthen your brand presence, broaden its visibility, and maximize ROI with our reliable marketing solutions designed for app store optimization.",
-      ctaLabel: "Select Plan",
-      href: "/packages/aso",
-    },
   ] satisfies PackageHighlight[],
 };
 
