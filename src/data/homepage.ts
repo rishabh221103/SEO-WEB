@@ -93,6 +93,15 @@ export const growthPackagesData = {
       ctaLabel: "Select Plan",
       href: "/packages/local-seo",
     },
+    {
+      id: "digital-marketing",
+      eyebrow: "DIGITAL MARKETING",
+      title: "I Want Complete Growth",
+      description:
+        "Grow your business, reach more customers, and build a powerful digital presence with our full-funnel SEO, social media, and content marketing plans.",
+      ctaLabel: "Select Plan",
+      href: "/packages/digital-marketing",
+    },
   ] satisfies PackageHighlight[],
 };
 

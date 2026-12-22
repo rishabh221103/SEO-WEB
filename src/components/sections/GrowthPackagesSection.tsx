@@ -7,7 +7,7 @@ const packageIcons: Record<string, string> = {
   "seo-ai": "/images/rbs/leads.png",
   "ecommerce-seo": "/images/rbs/sales.png",
   "local-seo": "/images/rbs/local-customers.png",
-  "aso-packages": "/images/rbs/brand-promotion.png",
+  "digital-marketing": "/images/rbs/brand-promotion.png",
 };
 
 export function GrowthPackagesSection() {
