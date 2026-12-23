@@ -26,18 +26,15 @@ function formatInr(amount: number): string {
 export function BuyNowTrigger({
   packageName,
   options,
-  defaultSelectedId,
 }: BuyNowTriggerProps) {
   const router = useRouter();
   const [isOpen, setIsOpen] = useState(false);
   const [selectedIds, setSelectedIds] = useState<string[]>(() =>
-    defaultSelectedId ? [defaultSelectedId] : options.map((o) => o.id)
+    options.map((o) => o.id)
   );
 
   const openModal = () => {
-    setSelectedIds(
-      defaultSelectedId ? [defaultSelectedId] : options.map((o) => o.id)
-    );
+    setSelectedIds(options.map((o) => o.id));
     setIsOpen(true);
   };
 
