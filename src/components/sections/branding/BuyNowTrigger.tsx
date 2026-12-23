@@ -10,7 +10,7 @@ export interface BuyNowOption {
   title: string;
   billingBadge: string;
   price: number;
-  summary: string;
+  summary: string[];
 }
 
 export interface BuyNowTriggerProps {
@@ -159,9 +159,13 @@ export function BuyNowTrigger({
                               </button>
                               <span
                                 role="tooltip"
-                                className="pointer-events-none absolute bottom-full left-1/2 z-30 mb-2 hidden w-64 -translate-x-1/2 rounded-lg border border-border-subtle bg-white p-2.5 text-xs font-normal leading-relaxed text-text-muted shadow-card-hover group-hover/info:block group-focus-within/info:block"
+                                className="pointer-events-none absolute bottom-full left-1/2 z-30 mb-2 hidden w-max max-w-[320px] -translate-x-1/2 space-y-1 rounded-lg border border-border-subtle bg-white p-2.5 text-xs font-normal leading-relaxed text-text-muted shadow-card-hover group-hover/info:block group-focus-within/info:block"
                               >
-                                {opt.summary}
+                                {opt.summary.map((line) => (
+                                  <span key={line} className="block whitespace-nowrap">
+                                    {line}
+                                  </span>
+                                ))}
                               </span>
                             </span>
                           </div>

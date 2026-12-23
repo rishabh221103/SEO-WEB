@@ -164,8 +164,7 @@ export function BrandingPackageDetailTemplate({
     price: sec.price ?? 0,
     summary: sec.items
       .slice(0, 4)
-      .map((item) => item.title.replace(/^\d+\.\s*/, ""))
-      .join(" • "),
+      .map((item) => item.title.replace(/^\d+\.\s*/, "")),
   }));
 
   return (
