@@ -259,9 +259,9 @@ export const ecommerceSeoService: ServicePageContent = {
       {
         id: "t-rajini",
         quote:
-          "The team completely transformed how we approach organic and AI search. Our visibility skyrocketed and we now see consistent citations and conversions.",
+          "The team helped grow CCAREECG (TTOOLECG), our ECG training, simulation, and report-viewing platform for medical, nursing, and allied health students and professionals aged 16 and up, with strong organic visibility and consistent conversions.",
         name: "Rajini Samuel",
-        company: "USA | medtechinnovations.com",
+        company: "CCAREECG (TTOOLECG)",
         photoSrc: "/images/rbs/rajini-samuel.jpg",
       },
     ],

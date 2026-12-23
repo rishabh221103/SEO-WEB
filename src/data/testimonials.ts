@@ -43,9 +43,9 @@ export const clientTestimonialsList: ClientTestimonialCardData[] = [
   {
     id: "rajini-samuel",
     quote:
-      "We hired Ranking By SEO for their AI SEO services, and the team completely transformed how we approach organic search. Our search visibility skyrocketed, thanks to them and we're now consistently cited across both Google and modern AI-powered platforms.",
+      "Working with the team on CCAREECG (TTOOLECG)—our ECG training, simulation, and report-viewing platform built for medical, nursing, and allied health students and professionals aged 16 and up—significantly boosted our visibility and user growth.",
     name: "Rajini Samuel",
-    company: "medtechinnovations.com (USA)",
+    company: "CCAREECG (TTOOLECG)",
     photoSrc: "/images/rbs/rajini-samuel.jpg",
   },
   {

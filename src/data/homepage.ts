@@ -55,10 +55,10 @@ export const heroData = {
     {
       id: "rajini-samuel",
       author: "Rajini Samuel says ,",
-      headline: "“Best AI SEO Company”",
+      headline: "“Outstanding Partner for CCAREECG”",
       quote:
-        "We hired Ranking By SEO for their AI SEO services, and the team completely transformed how we approach organic search. Our search visibility skyrocketed, thanks to them and we’re now consistently cited across both Google and modern AI-powered platforms.",
-      locationAndDomain: "USA | medtechinnovations.com",
+        "Working with the team on CCAREECG (TTOOLECG)—our ECG training, simulation, and report-viewing platform built for medical, nursing, and allied health students and professionals aged 16 and up—completely transformed our digital presence and reach.",
+      locationAndDomain: "CCAREECG (TTOOLECG) | Medical & Allied Health",
     },
   ] satisfies HeroTestimonial[],
 };
