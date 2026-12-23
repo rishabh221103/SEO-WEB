@@ -257,12 +257,12 @@ export const ecommerceSeoService: ServicePageContent = {
         photoSrc: "/images/rbs/yuri-ylo-grey-1.webp",
       },
       {
-        id: "t-david",
+        id: "t-rajini",
         quote:
           "The team completely transformed how we approach organic and AI search. Our visibility skyrocketed and we now see consistent citations and conversions.",
-        name: "David Vance",
+        name: "Rajini Samuel",
         company: "USA | medtechinnovations.com",
-        photoSrc: "/images/rbs/david-image-1.webp",
+        photoSrc: "/images/rbs/rajini-samuel.jpg",
       },
     ],
   },

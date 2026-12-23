@@ -53,8 +53,8 @@ export const heroData = {
       locationAndDomain: "USA | cateringofparis.com",
     },
     {
-      id: "david-vance",
-      author: "David Vance says ,",
+      id: "rajini-samuel",
+      author: "Rajini Samuel says ,",
       headline: "“Best AI SEO Company”",
       quote:
         "We hired Ranking By SEO for their AI SEO services, and the team completely transformed how we approach organic search. Our search visibility skyrocketed, thanks to them and we’re now consistently cited across both Google and modern AI-powered platforms.",

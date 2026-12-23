@@ -8,7 +8,7 @@ const portraitMap: Record<string, string> = {
   "hanan-nagi": "/images/rbs/hanan-nagi-1-1.webp",
   "peter-fabian": "/images/rbs/2-2-1.webp",
   "yuri-amsellem": "/images/rbs/yuri-ylo-grey-1.webp",
-  "david-vance": "/images/rbs/david-image-1.webp",
+  "rajini-samuel": "/images/rbs/rajini-samuel.jpg",
 };
 
 const orbitBadges = [

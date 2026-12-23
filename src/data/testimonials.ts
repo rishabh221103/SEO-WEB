@@ -41,12 +41,12 @@ export const clientTestimonialsList: ClientTestimonialCardData[] = [
     photoSrc: "/images/rbs/yuri-ylo-grey-1.webp",
   },
   {
-    id: "david-vance",
+    id: "rajini-samuel",
     quote:
       "We hired Ranking By SEO for their AI SEO services, and the team completely transformed how we approach organic search. Our search visibility skyrocketed, thanks to them and we're now consistently cited across both Google and modern AI-powered platforms.",
-    name: "David Vance",
+    name: "Rajini Samuel",
     company: "medtechinnovations.com (USA)",
-    photoSrc: "/images/rbs/david-image-1.webp",
+    photoSrc: "/images/rbs/rajini-samuel.jpg",
   },
   {
     id: "ellipse-christie",
