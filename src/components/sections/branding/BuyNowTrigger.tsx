@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Check, ShoppingCart, X } from "lucide-react";
+import { Check, Info, ShoppingCart, X } from "lucide-react";
 import { Button } from "@/components/ui";
 
 export interface BuyNowOption {
@@ -10,6 +10,7 @@ export interface BuyNowOption {
   title: string;
   billingBadge: string;
   price: number;
+  summary: string;
 }
 
 export interface BuyNowTriggerProps {
@@ -85,8 +86,8 @@ export function BuyNowTrigger({
           aria-modal="true"
           aria-labelledby="buy-now-modal-title"
         >
-          <div className="w-full max-w-lg overflow-hidden rounded-2xl border border-border-subtle bg-white shadow-card-hover">
-            <div className="flex items-center justify-between border-b border-border-subtle bg-white px-6 py-4">
+          <div className="w-full max-w-lg rounded-2xl border border-border-subtle bg-white shadow-card-hover">
+            <div className="flex items-center justify-between rounded-t-2xl border-b border-border-subtle bg-white px-6 py-4">
               <div>
                 <h3
                   id="buy-now-modal-title"
@@ -138,9 +139,32 @@ export function BuyNowTrigger({
                           {checked && <Check className="h-3.5 w-3.5" />}
                         </span>
                         <div>
-                          <span className="block text-sm font-normal text-brand-navy">
-                            {opt.title}
-                          </span>
+                          <div className="flex items-center gap-1.5">
+                            <span className="text-sm font-normal text-brand-navy">
+                              {opt.title}
+                            </span>
+                            <span
+                              className="group/info relative inline-flex"
+                              onClick={(e) => {
+                                e.preventDefault();
+                                e.stopPropagation();
+                              }}
+                            >
+                              <button
+                                type="button"
+                                aria-label={`Main details for ${opt.title}`}
+                                className="inline-flex h-4 w-4 cursor-pointer items-center justify-center rounded-full text-text-subtle transition-colors hover:text-brand-accent focus:outline-none"
+                              >
+                                <Info className="h-3.5 w-3.5" />
+                              </button>
+                              <span
+                                role="tooltip"
+                                className="pointer-events-none absolute bottom-full left-1/2 z-30 mb-2 hidden w-64 -translate-x-1/2 rounded-lg border border-border-subtle bg-white p-2.5 text-xs font-normal leading-relaxed text-text-muted shadow-card-hover group-hover/info:block group-focus-within/info:block"
+                              >
+                                {opt.summary}
+                              </span>
+                            </span>
+                          </div>
                           <span className="text-xs text-text-muted">
                             {opt.billingBadge}
                           </span>

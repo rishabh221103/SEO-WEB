@@ -162,6 +162,10 @@ export function BrandingPackageDetailTemplate({
     title: sec.title,
     billingBadge: sec.billingBadge,
     price: sec.price ?? 0,
+    summary: sec.items
+      .slice(0, 4)
+      .map((item) => item.title.replace(/^\d+\.\s*/, ""))
+      .join(" • "),
   }));
 
   return (
