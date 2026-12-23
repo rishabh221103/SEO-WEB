@@ -53,10 +53,12 @@ export function QuoteAndLeadFormsSection() {
     const params = new URLSearchParams(window.location.search);
     const pkg = params.get("package");
     const selected = params.get("selected");
+    const total = params.get("total");
     if (pkg || selected) {
       const lines: string[] = [];
       if (pkg) lines.push(`Package: ${pkg}`);
       if (selected) lines.push(`Selected Services: ${selected}`);
+      if (total) lines.push(`Estimated Total: ${total}`);
       quoteForm.setValue("message", lines.join("\n"));
 
       const lower = (selected ?? "").toLowerCase();

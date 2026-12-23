@@ -9,12 +9,17 @@ export interface BuyNowOption {
   id: string;
   title: string;
   billingBadge: string;
+  price: number;
 }
 
 export interface BuyNowTriggerProps {
   packageName: string;
   options: BuyNowOption[];
   defaultSelectedId?: string;
+}
+
+function formatInr(amount: number): string {
+  return `₹${amount.toLocaleString("en-IN")}`;
 }
 
 export function BuyNowTrigger({
@@ -41,15 +46,19 @@ export function BuyNowTrigger({
     );
   };
 
+  const selectedOptions = options.filter((opt) => selectedIds.includes(opt.id));
+  const totalAmount = selectedOptions.reduce((sum, opt) => sum + opt.price, 0);
+
   const handleProceed = () => {
-    const selectedTitles = options
-      .filter((opt) => selectedIds.includes(opt.id))
-      .map((opt) => opt.title);
+    const selectedSummary = selectedOptions
+      .map((opt) => `${opt.title} (${formatInr(opt.price)})`)
+      .join(", ");
 
     const params = new URLSearchParams();
     params.set("package", packageName);
-    if (selectedTitles.length > 0) {
-      params.set("selected", selectedTitles.join(", "));
+    if (selectedSummary) {
+      params.set("selected", selectedSummary);
+      params.set("total", formatInr(totalAmount));
     }
 
     setIsOpen(false);
@@ -128,37 +137,51 @@ export function BuyNowTrigger({
                         >
                           {checked && <Check className="h-3.5 w-3.5" />}
                         </span>
-                        <span className="text-sm font-normal text-brand-navy">
-                          {opt.title}
-                        </span>
+                        <div>
+                          <span className="block text-sm font-normal text-brand-navy">
+                            {opt.title}
+                          </span>
+                          <span className="text-xs text-text-muted">
+                            {opt.billingBadge}
+                          </span>
+                        </div>
                       </div>
 
-                      <span className="text-xs font-medium text-text-muted">
-                        {opt.billingBadge}
+                      <span className="shrink-0 text-sm font-normal text-brand-navy">
+                        {formatInr(opt.price)}
                       </span>
                     </label>
                   );
                 })}
               </div>
 
-              <div className="mt-6 flex items-center justify-end gap-3 border-t border-border-subtle pt-4">
-                <Button
-                  type="button"
-                  variant="outline"
-                  size="md"
-                  onClick={() => setIsOpen(false)}
-                >
-                  Cancel
-                </Button>
-                <Button
-                  type="button"
-                  variant="primary"
-                  size="md"
-                  disabled={selectedIds.length === 0}
-                  onClick={handleProceed}
-                >
-                  Continue to Quote ({selectedIds.length})
-                </Button>
+              <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border-subtle pt-4">
+                <div>
+                  <span className="text-xs text-text-muted">Selected Total</span>
+                  <p className="font-heading text-lg font-bold text-brand-navy">
+                    {formatInr(totalAmount)}
+                  </p>
+                </div>
+
+                <div className="flex items-center gap-3">
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="md"
+                    onClick={() => setIsOpen(false)}
+                  >
+                    Cancel
+                  </Button>
+                  <Button
+                    type="button"
+                    variant="primary"
+                    size="md"
+                    disabled={selectedIds.length === 0}
+                    onClick={handleProceed}
+                  >
+                    Continue to Quote ({selectedIds.length})
+                  </Button>
+                </div>
               </div>
             </div>
           </div>

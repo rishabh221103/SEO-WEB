@@ -13,6 +13,7 @@ export interface BrandingDetailSection {
   id: string;
   title: string;
   billingBadge: string;
+  price?: number;
   intro?: string;
   platforms?: string[];
   note?: string;
@@ -112,6 +113,7 @@ export const brandingPackageDetails: Record<
       id: "website-development",
       title: "Website Development",
       billingBadge: "One-Time",
+      price: 6000,
       intro:
         "A clean, mobile-ready business website built as a one-time setup deliverable so customers can find and contact you easily.",
       items: [
@@ -160,6 +162,7 @@ export const brandingPackageDetails: Record<
       id: "domain-hosting",
       title: "Domain & Web Hosting",
       billingBadge: "Included",
+      price: 2000,
       intro:
         "Essential domain, hosting, email, SSL, and backup specifications included to get your starter website online reliably.",
       items: [
@@ -209,6 +212,7 @@ export const brandingPackageDetails: Record<
       id: "seo-services",
       title: "SEO – Search Engine Optimization",
       billingBadge: "Monthly",
+      price: 3500,
       intro:
         "Foundational monthly SEO work focused on making your 5-page website discoverable in search engines and local listings.",
       items: [
@@ -268,6 +272,7 @@ export const brandingPackageDetails: Record<
       id: "social-media-marketing",
       title: "Social Media Marketing",
       billingBadge: "Monthly",
+      price: 2500,
       platforms: ["Facebook", "Instagram"],
       intro:
         "Consistent monthly brand presence across Facebook and Instagram to keep your audience engaged.",
@@ -309,6 +314,7 @@ export const brandingPackageDetails: Record<
       id: "support-maintenance",
       title: "Support and Maintenance",
       billingBadge: "Included",
+      price: 1000,
       intro:
         "Post-launch technical support and security basics to keep your starter website running smoothly.",
       items: [
@@ -463,6 +469,7 @@ export const brandingPackageDetails: Record<
       id: "website-development",
       title: "Website Development",
       billingBadge: "One-Time",
+      price: 10000,
       intro:
         "A custom-designed, scalable website built for higher conversion rates, content publishing, and fast page loads.",
       items: [
@@ -512,6 +519,7 @@ export const brandingPackageDetails: Record<
       id: "domain-hosting",
       title: "Domain & Web Hosting",
       billingBadge: "Included",
+      price: 3500,
       intro:
         "Upgraded hosting capacity, daily backups, caching, and priority support built for growing websites and higher traffic.",
       items: [
@@ -571,6 +579,7 @@ export const brandingPackageDetails: Record<
       id: "advanced-seo",
       title: "Advanced SEO",
       billingBadge: "Monthly",
+      price: 5500,
       intro:
         "Comprehensive monthly search optimization combining technical health, content creation, and authority building. (Note: Specific Google rankings cannot be guaranteed as search algorithms are controlled by search engines.)",
       items: [
@@ -640,6 +649,7 @@ export const brandingPackageDetails: Record<
       id: "social-media-marketing",
       title: "Social Media Marketing",
       billingBadge: "Monthly",
+      price: 4000,
       platforms: ["Instagram", "Facebook", "LinkedIn"],
       intro:
         "Multi-platform content planning and community presence built to grow brand awareness and trust across B2C and B2B audiences.",
@@ -690,6 +700,7 @@ export const brandingPackageDetails: Record<
       id: "support-maintenance",
       title: "Support and Revisions",
       billingBadge: "Included",
+      price: 2000,
       intro:
         "Extended technical support and design flexibility as your business scales.",
       items: [
@@ -836,6 +847,7 @@ export const brandingPackageDetails: Record<
       id: "website-software-development",
       title: "Website and Software Development",
       billingBadge: "One-Time / Custom",
+      price: 16000,
       intro:
         "Custom-engineered web platforms and business software designed around your workflows, integrations, and security standards.",
       items: [
@@ -885,6 +897,7 @@ export const brandingPackageDetails: Record<
       id: "domain-hosting",
       title: "Domain & Web Hosting",
       billingBadge: "Included",
+      price: 5000,
       intro:
         "Scalable enterprise infrastructure, automated backup strategies, database management, and proactive server monitoring.",
       items: [
@@ -949,6 +962,7 @@ export const brandingPackageDetails: Record<
       id: "advanced-seo",
       title: "Advanced SEO",
       billingBadge: "Monthly / Custom",
+      price: 7000,
       intro:
         "Enterprise-grade organic growth strategies spanning technical architecture, multi-market visibility, and conversion rate optimization.",
       items: [
@@ -1003,6 +1017,7 @@ export const brandingPackageDetails: Record<
       id: "social-media-marketing",
       title: "Complete Social Media Marketing",
       billingBadge: "Monthly / Custom",
+      price: 5000,
       platforms: ["All Major Social Media Platforms"],
       intro:
         "Full-scale social media management, creative production, and influencer coordination tailored to your brand.",
@@ -1054,6 +1069,7 @@ export const brandingPackageDetails: Record<
       id: "advertising",
       title: "Omnichannel Paid Advertising",
       billingBadge: "Monthly / Custom",
+      price: 4000,
       intro:
         "Full-funnel paid acquisition across Search and Social with retargeting and conversion attribution.",
       note: "Advertising budgets are paid separately by the client.",
@@ -1079,6 +1095,7 @@ export const brandingPackageDetails: Record<
       id: "dedicated-support",
       title: "Dedicated Support and Governance",
       billingBadge: "Priority",
+      price: 3000,
       intro:
         "Final deliverables, pricing, timelines, and support arrangements are decided after understanding your requirements.",
       items: [

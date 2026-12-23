@@ -59,6 +59,11 @@ function DetailSectionBlock({
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
+            {typeof section.price === "number" && (
+              <span className="font-heading text-base font-bold text-brand-navy">
+                ₹{section.price.toLocaleString("en-IN")}
+              </span>
+            )}
             <span
               className={`rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider ${
                 section.billingBadge.includes("One-Time")
@@ -156,6 +161,7 @@ export function BrandingPackageDetailTemplate({
     id: sec.id,
     title: sec.title,
     billingBadge: sec.billingBadge,
+    price: sec.price ?? 0,
   }));
 
   return (
