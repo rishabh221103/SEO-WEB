@@ -22,7 +22,7 @@ export function BrandingWhatsIncluded({ packages }: BrandingWhatsIncludedProps) 
       <div
         role="tablist"
         aria-label="Select package to inspect deliverables"
-        className="flex flex-wrap justify-center gap-3"
+        className="flex flex-wrap justify-center gap-5"
       >
         {packages.map((pkg) => {
           const isSelected = pkg.id === activePackage.id;
@@ -35,8 +35,8 @@ export function BrandingWhatsIncluded({ packages }: BrandingWhatsIncludedProps) 
               onClick={() => setActiveId(pkg.id)}
               className={`inline-flex cursor-pointer items-center gap-2 rounded-lg border px-5 py-2.5 text-sm font-semibold transition-colors ${
                 isSelected
-                  ? "border-brand-navy bg-brand-navy text-white"
-                  : "border-border-subtle bg-white text-brand-navy hover:border-brand-navy/40"
+                  ? "border-brand-accent bg-white text-brand-accent shadow-card"
+                  : "border-border-subtle bg-white text-brand-navy hover:border-brand-accent/40"
               }`}
             >
               <span>{pkg.name.split("–")[0].trim()}</span>
