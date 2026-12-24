@@ -82,7 +82,7 @@ export default function BrandingPage() {
             <div className="lg:col-span-6">
               <div className="mx-auto max-w-md overflow-hidden rounded-2xl bg-surface-slate lg:max-w-lg">
                 <img
-                  src="/images/rbs/branding-hero-bg.jpg"
+                  src="/images/rbs/branding-hero-bg.png"
                   alt="SEO and digital brand growth illustration"
                   className="h-auto w-full object-cover mix-blend-multiply"
                 />
