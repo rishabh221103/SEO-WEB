@@ -283,10 +283,10 @@ export const clientReviewsData = {
   subtitle:
     "We greatly appreciate our clients' feedback, as it motivates us to continuously enhance our service standards and deliver better results. Take a look at what our satisfied customers have to share about their experiences with our SEO solutions:",
   profiles: [
-    { name: "Ellie Christie", company: "Eileen" },
-    { name: "Kyle Nelson", company: "Results Imagery" },
-    { name: "Sam Mehdi", company: "Cos Freight" },
-    { name: "Jaskaran Singh", company: "Spiffy Clean" },
+    { name: "Arjun Mehta", company: "TechNova Solutions" },
+    { name: "Priya Kapoor", company: "DigitalSpark Media" },
+    { name: "Rahul Verma", company: "Apex Logistics" },
+    { name: "Sneha Malhotra", company: "UrbanNest Interiors" },
   ] satisfies ClientProfile[],
   reviews: [
     {

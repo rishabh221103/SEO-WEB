@@ -3,10 +3,10 @@ import { Container, SectionHeading } from "@/components/ui";
 import { clientReviewsData } from "@/data/homepage";
 
 const clientPhotoMap: Record<string, string> = {
-  "Ellie Christie": "/images/rbs/ellie-christie.jpg",
-  "Kyle Nelson": "/images/rbs/kyle-nelson-profile.jpg",
-  "Sam Mehdi": "/images/rbs/sam-mehdi-profile.jpg",
-  "Jaskaran Singh": "/images/rbs/jaskaran-singh.jpg",
+  "Arjun Mehta": "/images/rbs/arjun-mehta.jpg",
+  "Priya Kapoor": "/images/rbs/priya-kapoor.jpg",
+  "Rahul Verma": "/images/rbs/rahul-verma.jpg",
+  "Sneha Malhotra": "/images/rbs/sneha-malhotra.jpg",
 };
 
 export function ClientReviewsSection() {
