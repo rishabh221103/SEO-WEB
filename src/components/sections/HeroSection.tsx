@@ -5,9 +5,9 @@ import { Container } from "@/components/ui";
 import { heroData } from "@/data/homepage";
 
 const portraitMap: Record<string, string> = {
-  "hanan-nagi": "/images/rbs/hanan-nagi-1-1.webp",
-  "peter-fabian": "/images/rbs/2-2-1.webp",
-  "yuri-amsellem": "/images/rbs/yuri-ylo-grey-1.webp",
+  "rahul-sharma": "/images/rbs/rahul-hop-platform.jpg",
+  "ananya-mehta": "/images/rbs/ananya-seo-analytics.jpg",
+  "priya-verma": "/images/rbs/priya-healthcare.jpg",
   "rajini-samuel": "/images/rbs/rajini-samuel.jpg",
 };
 
@@ -60,7 +60,7 @@ const featuredMediaLogos = [
 ];
 
 export function HeroSection() {
-  const [activeIndex, setActiveIndex] = useState(1); // Default to Peter Fabian like reference
+  const [activeIndex, setActiveIndex] = useState(0);
   const testimonials = heroData.testimonials;
   const active = testimonials[activeIndex];
   const portraitSrc = portraitMap[active.id];

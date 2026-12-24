@@ -17,28 +17,28 @@ export const clientTestimonialsList: ClientTestimonialCardData[] = [
     photoSrc: "/images/rbs/david-image-1.webp",
   },
   {
-    id: "hanan-nagi",
+    id: "rahul-sharma",
     quote:
-      "It is our pleasure to recommend services of Ranking By SEO. They have done a fantastic job of optimizing our site, increasing organic inquiries, and keeping our team informed with clear weekly progress updates.",
-    name: "Hanan Nagi",
-    company: "Hni.ae (UAE)",
-    photoSrc: "/images/rbs/hanan-nagi-1-1.webp",
+      "We developed a full-stack platform that connects people with assistance, donations, and community support. The solution provides secure user management and seamless request coordination.",
+    name: "Rahul Sharma",
+    company: "India | HOP Platform",
+    photoSrc: "/images/rbs/rahul-hop-platform.jpg",
   },
   {
-    id: "peter-fabian",
+    id: "ananya-mehta",
     quote:
-      "With the knowledge that our online image is in good hands, and that it is growing stronger and more reputable with each passing day, Lalit Sharma and his company Ranking By SEO has my highest recommendation and I believe he would also be a tremendous asset for your company.",
-    name: "Peter Fabian",
-    company: "usace.com (Canada)",
-    photoSrc: "/images/rbs/2-2-1.webp",
+      "We created a digital growth strategy focused on improving search engine visibility, increasing organic traffic, and building a stronger online presence.",
+    name: "Ananya Mehta",
+    company: "UAE | Digital Marketing",
+    photoSrc: "/images/rbs/ananya-seo-analytics.jpg",
   },
   {
-    id: "yuri-amsellem",
+    id: "priya-verma",
     quote:
-      "This is to recommend Ranking By SEO as a reliable and professional company. They have been handling all our search engine optimization matters for a long time, and have always been very helpful and efficient.",
-    name: "Yuri Amsellem",
-    company: "cateringofparis.com (USA)",
-    photoSrc: "/images/rbs/yuri-ylo-grey-1.webp",
+      "We designed a modern healthcare consultation website with appointment booking, doctor profiles, and an easy-to-use interface for patients.",
+    name: "Priya Verma",
+    company: "India | Healthcare Website",
+    photoSrc: "/images/rbs/priya-healthcare.jpg",
   },
   {
     id: "rajini-samuel",

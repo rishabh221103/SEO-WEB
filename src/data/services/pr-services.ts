@@ -315,20 +315,20 @@ export const prServices: ServicePageContent = {
       "Hear from leadership teams who strengthened their brand authority and media presence with our PR services.",
     items: [
       {
-        id: "pr-peter",
+        id: "pr-rahul",
         quote:
-          "With the knowledge that our online image is in good hands, and that it is growing stronger and more reputable with each passing day, Ranking By SEO has my highest recommendation.",
-        name: "Peter Fabian",
-        company: "Canada | usace.com",
-        photoSrc: "/images/rbs/2-2-1.webp",
+          "We developed a full-stack platform that connects people with assistance, donations, and community support. The solution provides secure user management and seamless request coordination.",
+        name: "Rahul Sharma",
+        company: "India | HOP Platform",
+        photoSrc: "/images/rbs/rahul-hop-platform.jpg",
       },
       {
-        id: "pr-hanan",
+        id: "pr-ananya",
         quote:
-          "It is our pleasure to recommend services of Ranking By SEO. They have done a fantastic job of strengthening our brand visibility and online presence.",
-        name: "Hanan Nagi",
-        company: "UAE | Hni.ae",
-        photoSrc: "/images/rbs/hanan-nagi-1-1.webp",
+          "We created a digital growth strategy focused on improving search engine visibility, increasing organic traffic, and building a stronger online presence.",
+        name: "Ananya Mehta",
+        company: "UAE | Digital Marketing",
+        photoSrc: "/images/rbs/ananya-seo-analytics.jpg",
       },
     ],
   },

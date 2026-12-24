@@ -29,28 +29,28 @@ export const heroData = {
   ],
   testimonials: [
     {
-      id: "hanan-nagi",
-      author: "Hanan Nagi says ,",
-      headline: "“I Recommend”",
+      id: "rahul-sharma",
+      author: "Rahul Sharma says ,",
+      headline: "“Excellent Development Experience”",
       quote:
-        "It is our pleasure to recommend services of Ranking By SEO. They have done a fantastic job of optimizing our site",
-      locationAndDomain: "UAE | Hni.ae",
+        "We developed a full-stack platform that connects people with assistance, donations, and community support. The solution provides secure user management and seamless request coordination.",
+      locationAndDomain: "India | HOP Platform",
     },
     {
-      id: "peter-fabian",
-      author: "Peter Fabian says ,",
-      headline: "“Happy to Share”",
+      id: "ananya-mehta",
+      author: "Ananya Mehta says ,",
+      headline: "“Great Results and Professional Service”",
       quote:
-        "With the knowledge that our online image is in good hands, and that it is growing stronger and more reputable with each passing day, Lalit Sharma and his company Ranking By SEO has my highest recommendation and I believe he would also be a tremendous asset for your company.",
-      locationAndDomain: "Canada | usace.com",
+        "We created a digital growth strategy focused on improving search engine visibility, increasing organic traffic, and building a stronger online presence.",
+      locationAndDomain: "UAE | Digital Marketing",
     },
     {
-      id: "yuri-amsellem",
-      author: "Yuri Amsellem says ,",
-      headline: "“Game-Changer for Growth”",
+      id: "priya-verma",
+      author: "Priya Verma says ,",
+      headline: "“A Smooth and Reliable Solution”",
       quote:
-        "This is to recommend Ranking By SEO as a reliable and professional company, They have been handling all our search engine optimization matters for a long time, and have always been very helpful and efficient.",
-      locationAndDomain: "USA | cateringofparis.com",
+        "We designed a modern healthcare consultation website with appointment booking, doctor profiles, and an easy-to-use interface for patients.",
+      locationAndDomain: "India | Healthcare Website",
     },
     {
       id: "rajini-samuel",
