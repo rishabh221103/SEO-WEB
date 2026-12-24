@@ -12,7 +12,7 @@ const packageIcons: Record<string, string> = {
 
 export function GrowthPackagesSection() {
   return (
-    <section className="bg-[#f8f8f8] py-14 lg:py-16">
+    <section className="bg-[#f6f7f7] py-14 lg:py-16">
       <Container>
         <SectionHeading
           title={growthPackagesData.heading}

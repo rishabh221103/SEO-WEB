@@ -53,37 +53,49 @@ export default function DigitalMarketingPackagesPage() {
             />
           </div>
 
-          <div className="max-w-3xl">
-            <h1 className="font-heading text-3xl font-extrabold leading-tight text-brand-navy sm:text-4xl lg:text-5xl">
-              {hero.heading}
-            </h1>
+          <div className="grid items-center gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-6">
+              <h1 className="font-heading text-3xl font-extrabold leading-tight text-brand-navy sm:text-4xl lg:text-5xl">
+                {hero.heading}
+              </h1>
 
-            <p className="mt-4 text-lg font-medium leading-relaxed text-brand-navy/90 sm:text-xl">
-              {hero.subtitle}
-            </p>
+              <p className="mt-4 text-lg font-medium leading-relaxed text-brand-navy/90 sm:text-xl">
+                {hero.subtitle}
+              </p>
 
-            <p className="mt-4 text-base leading-relaxed text-text-muted">
-              {hero.description}
-            </p>
+              <p className="mt-4 text-base leading-relaxed text-text-muted">
+                {hero.description}
+              </p>
 
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Button href={hero.primaryCta.href} variant="primary" size="lg">
-                {hero.primaryCta.label}
-              </Button>
-              <Button
-                href={hero.secondaryCta.href}
-                variant="outline"
-                size="lg"
-              >
-                {hero.secondaryCta.label}
-              </Button>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Button href={hero.primaryCta.href} variant="primary" size="lg">
+                  {hero.primaryCta.label}
+                </Button>
+                <Button
+                  href={hero.secondaryCta.href}
+                  variant="outline"
+                  size="lg"
+                >
+                  {hero.secondaryCta.label}
+                </Button>
+              </div>
+            </div>
+
+            <div className="lg:col-span-6">
+              <div className="mx-auto max-w-md overflow-hidden rounded-2xl bg-surface-slate lg:max-w-lg">
+                <img
+                  src="/images/rbs/digital-marketing-hero.png"
+                  alt="Digital marketing and social media strategy illustration"
+                  className="h-auto w-full object-cover mix-blend-multiply"
+                />
+              </div>
             </div>
           </div>
         </Container>
       </section>
 
       {/* 2. Pricing Cards Section */}
-      <section id="pricing-packages" className="bg-white py-14 lg:py-20">
+      <section id="pricing-packages" className="bg-[#f6f7f7] py-14 lg:py-20">
         <Container>
           <SectionHeading
             title="Choose Your Digital Marketing Plan"
@@ -231,7 +243,7 @@ export default function DigitalMarketingPackagesPage() {
       </section>
 
       {/* 4. Important Business Conditions */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title={importantConditions.heading}

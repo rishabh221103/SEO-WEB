@@ -152,7 +152,7 @@ export function PackagePageTemplate({ data }: { data: PackagePageData }) {
         logos={data.featuredOn.logos}
       />
 
-      <section id="packages-table" className="bg-surface-muted py-14 lg:py-16">
+      <section id="packages-table" className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title={data.plansSection.heading}

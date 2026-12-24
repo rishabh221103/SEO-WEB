@@ -18,7 +18,7 @@ export function WhyChooseUs({
   imageAlt,
 }: WhyChooseUsProps) {
   return (
-    <section className="bg-surface-muted py-14 lg:py-16">
+    <section className="bg-[#f6f7f7] py-14 lg:py-16">
       <Container>
         <SectionHeading title={heading} subtitle={intro} align="center" />
 

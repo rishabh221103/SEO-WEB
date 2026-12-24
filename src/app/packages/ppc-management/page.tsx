@@ -83,7 +83,7 @@ export default function PpcManagementPackagesPage() {
       </section>
 
       {/* 2. Pricing Cards Section */}
-      <section id="pricing-packages" className="bg-white py-14 lg:py-20">
+      <section id="pricing-packages" className="bg-[#f6f7f7] py-14 lg:py-20">
         <Container>
           <SectionHeading
             title="Choose Your Google Ads PPC Package"
@@ -231,7 +231,7 @@ export default function PpcManagementPackagesPage() {
       </section>
 
       {/* 4. Important PPC Terms & Conditions */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title={importantTerms.heading}

@@ -205,7 +205,7 @@ export function MetaAdsDetailTemplate({
       </section>
 
       {/* 2. Complete List of Included Services */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title="Complete List of Included Services"
@@ -239,7 +239,7 @@ export function MetaAdsDetailTemplate({
       {/* 4. Audience Research and Targeting */}
       <MetaAdsSectionGrid
         section={audienceTargeting}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<Users className="h-5 w-5" />}
       />
 
@@ -253,7 +253,7 @@ export function MetaAdsDetailTemplate({
       {/* 6. Pixel and Conversion Tracking Details */}
       <MetaAdsSectionGrid
         section={pixelTracking}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<Crosshair className="h-5 w-5" />}
       />
 
@@ -267,7 +267,7 @@ export function MetaAdsDetailTemplate({
       {/* 8. Reporting and Analytics */}
       <MetaAdsSectionGrid
         section={reportingAnalytics}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<BarChart3 className="h-5 w-5" />}
       />
 
@@ -298,7 +298,7 @@ export function MetaAdsDetailTemplate({
       </section>
 
       {/* 10. Frequently Asked Questions */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title="Frequently Asked Questions"

@@ -12,7 +12,7 @@ export function AdditionalServicesTabsSection() {
     additionalServicesData.tabs[0];
 
   return (
-    <section className="bg-[#f5f5f5] py-14 lg:py-16">
+    <section className="bg-[#f6f7f7] py-14 lg:py-16">
       <Container>
         <SectionHeading
           title={additionalServicesData.heading}

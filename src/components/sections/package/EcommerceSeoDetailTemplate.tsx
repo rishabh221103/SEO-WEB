@@ -203,7 +203,7 @@ export function EcommerceSeoDetailTemplate({
       </section>
 
       {/* 2. Complete List of Included Services */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title="Complete List of Included Services"
@@ -237,7 +237,7 @@ export function EcommerceSeoDetailTemplate({
       {/* 4. Category Page SEO Details */}
       <EcomSectionGrid
         section={categoryPageSeo}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<Layers className="h-5 w-5" />}
       />
 
@@ -251,7 +251,7 @@ export function EcommerceSeoDetailTemplate({
       {/* 6. Technical SEO Services */}
       <EcomSectionGrid
         section={technicalSeo}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<Wrench className="h-5 w-5" />}
       />
 
@@ -265,7 +265,7 @@ export function EcommerceSeoDetailTemplate({
       {/* 8. Website Structure Optimization */}
       <EcomSectionGrid
         section={websiteStructure}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<FolderTree className="h-5 w-5" />}
       />
 
@@ -277,7 +277,7 @@ export function EcommerceSeoDetailTemplate({
       />
 
       {/* 10. Important Service Conditions */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title="Important Service Conditions"

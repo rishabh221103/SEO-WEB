@@ -47,7 +47,7 @@ export default function TestimonialsPage() {
         </Container>
       </section>
 
-      <section className="bg-surface-muted py-12 lg:py-16">
+      <section className="bg-[#f6f7f7] py-12 lg:py-16">
         <Container>
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
             {clientTestimonialsList.map((testimonial) => (

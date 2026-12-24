@@ -220,7 +220,7 @@ export function DigitalMarketingDetailTemplate({
       {/* 2. Complete SEO Services */}
       <DmSectionGrid
         section={seoSection}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<Search className="h-5 w-5" />}
       />
 
@@ -234,7 +234,7 @@ export function DigitalMarketingDetailTemplate({
       {/* 4. Content Marketing */}
       <DmSectionGrid
         section={contentSection}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<FileText className="h-5 w-5" />}
       />
 
@@ -251,7 +251,7 @@ export function DigitalMarketingDetailTemplate({
       {additionalServices && (
         <DmSectionGrid
           section={additionalServices}
-          bgClass="bg-white"
+          bgClass="bg-surface-slate"
           icon={<Sparkles className="h-5 w-5" />}
         />
       )}
@@ -298,7 +298,7 @@ export function DigitalMarketingDetailTemplate({
       {/* 7. Reporting and Analytics */}
       <DmSectionGrid
         section={reportingSection}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<BarChart3 className="h-5 w-5" />}
       />
 
@@ -310,7 +310,7 @@ export function DigitalMarketingDetailTemplate({
       />
 
       {/* 9. Important Notes */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title="Important Notes & Business Conditions"

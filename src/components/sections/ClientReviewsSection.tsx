@@ -11,7 +11,7 @@ const clientPhotoMap: Record<string, string> = {
 
 export function ClientReviewsSection() {
   return (
-    <section className="bg-white py-14 lg:py-16">
+    <section className="bg-[#f6f7f7] py-14 lg:py-16">
       <Container>
         <SectionHeading
           title={clientReviewsData.heading}

@@ -215,7 +215,7 @@ export function PpcManagementDetailTemplate({
       {/* 2. Google Ads Setup */}
       <PpcSectionGrid
         section={googleAdsSetup}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<Settings className="h-5 w-5" />}
       />
 
@@ -229,7 +229,7 @@ export function PpcManagementDetailTemplate({
       {/* 4. Ad Copywriting and Creation */}
       <PpcSectionGrid
         section={adCreation}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<FileEdit className="h-5 w-5" />}
       />
 
@@ -243,7 +243,7 @@ export function PpcManagementDetailTemplate({
       {/* 6. Bid and Budget Optimization */}
       <PpcSectionGrid
         section={bidAndBudget}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<DollarSign className="h-5 w-5" />}
       />
 
@@ -257,7 +257,7 @@ export function PpcManagementDetailTemplate({
       {/* 8. Reporting and Analytics */}
       <PpcSectionGrid
         section={reportingAndAnalytics}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<BarChart3 className="h-5 w-5" />}
       />
 
@@ -297,7 +297,7 @@ export function PpcManagementDetailTemplate({
       </section>
 
       {/* 10. Important Notes */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title="Important PPC Terms & Conditions"

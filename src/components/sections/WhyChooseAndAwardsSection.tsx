@@ -6,7 +6,7 @@ export function WhyChooseAndAwardsSection() {
   return (
     <>
       {/* Why Choose Ranking By SEO (#f5f5f5) */}
-      <section className="bg-[#f5f5f5] py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title={whyChooseData.heading}
@@ -36,7 +36,7 @@ export function WhyChooseAndAwardsSection() {
       </section>
 
       {/* Our Awards and Partnerships (#ffffff) */}
-      <section className="border-b border-border-subtle bg-white py-14 lg:py-16">
+      <section className="border-b border-border-subtle bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title={awardsData.heading}

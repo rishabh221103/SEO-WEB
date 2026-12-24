@@ -140,7 +140,7 @@ export function SocialMediaDetailTemplate({
       </section>
 
       {/* 2. Monthly Content Deliverables */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title="Monthly Content Deliverables"
@@ -195,7 +195,7 @@ export function SocialMediaDetailTemplate({
       </section>
 
       {/* 4. Content Planning and Publishing Details */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <div className="flex items-center gap-3 border-b border-border-subtle pb-5">
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-primary/10 text-brand-primary">
@@ -265,7 +265,7 @@ export function SocialMediaDetailTemplate({
       </section>
 
       {/* 6. Important Service Conditions */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title="Important Service Conditions"

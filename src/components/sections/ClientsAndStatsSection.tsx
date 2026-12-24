@@ -29,7 +29,7 @@ export function ClientsAndStatsSection() {
   return (
     <>
       {/* White Clients Section */}
-      <section className="bg-white py-12">
+      <section className="bg-[#f6f7f7] py-12">
         <Container>
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
             <h2 className="font-heading text-2xl font-bold text-brand-navy">

@@ -199,7 +199,7 @@ export function LocalSeoDetailTemplate({
       </section>
 
       {/* 2. Complete List of Included Local SEO Services */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title="Included Local SEO Services"
@@ -233,7 +233,7 @@ export function LocalSeoDetailTemplate({
       {/* 4. Local Keyword Research */}
       <LocalSeoSectionGrid
         section={keywordSection}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<Search className="h-5 w-5" />}
       />
 
@@ -247,7 +247,7 @@ export function LocalSeoDetailTemplate({
       {/* 6. Local Citations and NAP Optimization */}
       <LocalSeoSectionGrid
         section={citationsNapSection}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<MapPin className="h-5 w-5" />}
       />
 
@@ -259,7 +259,7 @@ export function LocalSeoDetailTemplate({
       />
 
       {/* 8. Important Conditions */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title="Important Conditions"

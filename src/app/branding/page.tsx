@@ -93,7 +93,7 @@ export default function BrandingPage() {
       </section>
 
       {/* 2. Pricing Section */}
-      <section id="pricing-packages" className="bg-white py-14 lg:py-20">
+      <section id="pricing-packages" className="bg-[#f6f7f7] py-14 lg:py-20">
         <Container>
           <SectionHeading
             title={pricingSection.heading}
@@ -219,7 +219,7 @@ export default function BrandingPage() {
       </section>
 
       {/* 4. Package Comparison Table */}
-      <section className="bg-white py-14 lg:py-20">
+      <section className="bg-[#f6f7f7] py-14 lg:py-20">
         <Container>
           <SectionHeading
             title={comparison.heading}

@@ -73,7 +73,7 @@ export function HeroSection() {
   }, [testimonials.length]);
 
   return (
-    <section className="bg-[#f8f8f8] py-10 lg:py-14">
+    <section className="bg-[#f6f7f7] py-10 lg:py-14">
       <Container>
         {/* Centered Top Headline */}
         <h1 className="mx-auto max-w-4xl text-center font-heading text-2xl font-bold tracking-tight text-brand-navy sm:text-3xl lg:text-[32px]">

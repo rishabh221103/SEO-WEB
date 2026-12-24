@@ -10,7 +10,7 @@ export function ProcessSection() {
     processData.steps.find((s) => s.id === activeId) ?? processData.steps[0];
 
   return (
-    <section className="border-y border-border-subtle bg-white py-14 lg:py-16">
+    <section className="border-y border-border-subtle bg-[#f6f7f7] py-14 lg:py-16">
       <Container>
         <SectionHeading
           title={processData.heading}

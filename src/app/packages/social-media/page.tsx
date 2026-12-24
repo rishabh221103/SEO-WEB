@@ -83,7 +83,7 @@ export default function SocialMediaPackagesPage() {
       </section>
 
       {/* 2. Pricing Cards Section */}
-      <section id="pricing-packages" className="bg-white py-14 lg:py-20">
+      <section id="pricing-packages" className="bg-[#f6f7f7] py-14 lg:py-20">
         <Container>
           <SectionHeading
             title="Choose Your Social Media Package"
@@ -218,7 +218,7 @@ export default function SocialMediaPackagesPage() {
       </section>
 
       {/* 4. Important Service Conditions */}
-      <section className="bg-white py-14 lg:py-16">
+      <section className="bg-[#f6f7f7] py-14 lg:py-16">
         <Container>
           <SectionHeading
             title={importantConditions.heading}

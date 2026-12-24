@@ -251,7 +251,7 @@ export function BrandingPackageDetailTemplate({
       {/* 3. Website Development Section */}
       <DetailSectionBlock
         section={websiteSection}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<Globe className="h-5 w-5" />}
         packageName={packageName}
         buyNowOptions={buyNowOptions}
@@ -270,7 +270,7 @@ export function BrandingPackageDetailTemplate({
       {/* 5. SEO Services Section */}
       <DetailSectionBlock
         section={seoSection}
-        bgClass="bg-white"
+        bgClass="bg-surface-slate"
         icon={<Search className="h-5 w-5" />}
         packageName={packageName}
         buyNowOptions={buyNowOptions}
@@ -289,7 +289,7 @@ export function BrandingPackageDetailTemplate({
       {advertisingSection && (
         <DetailSectionBlock
           section={advertisingSection}
-          bgClass="bg-white"
+          bgClass="bg-surface-slate"
           icon={<Megaphone className="h-5 w-5" />}
           packageName={packageName}
           buyNowOptions={buyNowOptions}
@@ -299,7 +299,7 @@ export function BrandingPackageDetailTemplate({
       {/* 8. Support and Maintenance Section */}
       <DetailSectionBlock
         section={supportSection}
-        bgClass={advertisingSection ? "bg-surface-slate" : "bg-white"}
+        bgClass={advertisingSection ? "bg-surface-slate" : "bg-surface-slate"}
         icon={<Headphones className="h-5 w-5" />}
         packageName={packageName}
         buyNowOptions={buyNowOptions}
