@@ -111,17 +111,18 @@ export default function BrandingPage() {
                   </div>
                 )}
 
-                <div>
-                  <div className="flex flex-wrap items-center gap-2.5">
-                    <h3 className="font-heading text-xl font-bold text-brand-navy">
-                      {pkg.name}
-                    </h3>
-                    {pkg.displayPrice && (
-                      <span className="inline-flex shrink-0 items-center rounded-full border border-brand-accent/30 bg-brand-accent/10 px-3 py-1 font-heading text-sm font-extrabold text-brand-accent">
-                        {pkg.displayPrice}
-                      </span>
-                    )}
+                {pkg.displayPrice && (
+                  <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-xl">
+                    <span className="absolute -right-9 top-5 w-36 rotate-45 bg-brand-accent py-1 text-center font-heading text-xs font-extrabold tracking-wide text-white shadow-sm">
+                      {pkg.displayPrice}
+                    </span>
                   </div>
+                )}
+
+                <div>
+                  <h3 className="pr-14 font-heading text-xl font-bold text-brand-navy">
+                    {pkg.name}
+                  </h3>
                   <p className="mt-2 text-sm leading-relaxed text-text-muted">
                     {pkg.tagline}
                   </p>
