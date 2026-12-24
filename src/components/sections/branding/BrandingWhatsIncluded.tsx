@@ -22,7 +22,7 @@ export function BrandingWhatsIncluded({ packages }: BrandingWhatsIncludedProps) 
       <div
         role="tablist"
         aria-label="Select package to inspect deliverables"
-        className="mx-auto flex max-w-2xl flex-wrap justify-center gap-2 rounded-xl border border-border-subtle bg-white p-2 shadow-card"
+        className="flex flex-wrap justify-center gap-3"
       >
         {packages.map((pkg) => {
           const isSelected = pkg.id === activePackage.id;
@@ -33,10 +33,10 @@ export function BrandingWhatsIncluded({ packages }: BrandingWhatsIncludedProps) 
               role="tab"
               aria-selected={isSelected}
               onClick={() => setActiveId(pkg.id)}
-              className={`inline-flex cursor-pointer items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-all duration-200 ${
+              className={`inline-flex cursor-pointer items-center gap-2 rounded-lg border px-5 py-2.5 text-sm font-semibold transition-colors ${
                 isSelected
-                  ? "bg-brand-navy text-white shadow-card"
-                  : "text-brand-navy hover:bg-surface-slate"
+                  ? "border-brand-navy bg-brand-navy text-white"
+                  : "border-border-subtle bg-white text-brand-navy hover:border-brand-navy/40"
               }`}
             >
               <span>{pkg.name.split("–")[0].trim()}</span>
