@@ -57,14 +57,29 @@ export function QuoteAndLeadFormsSection() {
     if (pkg || selected) {
       const lines: string[] = [];
       if (pkg) lines.push(`Package: ${pkg}`);
-      if (selected) lines.push(`Selected Services: ${selected}`);
+      const serviceItems = (selected ?? "")
+        .split(/\n|\s*,\s*(?=[A-Za-z])/)
+        .map((item) => item.trim())
+        .filter(Boolean);
+      if (serviceItems.length > 0) {
+        lines.push("Selected Services:");
+        for (const item of serviceItems) {
+          lines.push(`- ${item}`);
+        }
+      }
       if (total) lines.push(`Estimated Total: ${total}`);
       quoteForm.setValue("message", lines.join("\n"));
 
       const lower = (selected ?? "").toLowerCase();
-      if (lower === "seo" || lower.startsWith("seo –")) {
+      if (
+        serviceItems.length === 1 &&
+        (lower === "seo" || lower.startsWith("seo –"))
+      ) {
         quoteForm.setValue("service", "SEO");
-      } else if (lower.includes("social media") && !lower.includes(",")) {
+      } else if (
+        serviceItems.length === 1 &&
+        lower.includes("social media")
+      ) {
         quoteForm.setValue("service", "Social Media");
       } else {
         quoteForm.setValue("service", "Other");

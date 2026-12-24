@@ -50,7 +50,7 @@ export function BuyNowTrigger({
   const handleProceed = () => {
     const selectedSummary = selectedOptions
       .map((opt) => `${opt.title} (${formatInr(opt.price)})`)
-      .join(", ");
+      .join("\n");
 
     const params = new URLSearchParams();
     params.set("package", packageName);
