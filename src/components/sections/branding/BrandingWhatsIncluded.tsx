@@ -61,26 +61,27 @@ export function BrandingWhatsIncluded({ packages }: BrandingWhatsIncludedProps) 
         {activePackage.sections.map((section) => (
           <div
             key={`${activePackage.id}-${section.title}`}
-            className="flex flex-col rounded-xl border border-border-subtle bg-white p-6 shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:shadow-card-hover"
+            className="relative flex flex-col overflow-hidden rounded-xl border border-border-subtle bg-white p-6 shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:shadow-card-hover"
           >
-            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border-subtle pb-4">
-              <div className="flex items-center gap-2.5">
-                <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-primary/10 text-brand-primary">
-                  <Layers className="h-4 w-4" />
-                </span>
-                <h3 className="font-heading text-lg font-bold text-brand-navy">
-                  {section.title}
-                </h3>
-              </div>
+            <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-xl">
               <span
-                className={`rounded-full px-3 py-1 text-xs font-semibold ${
+                className={`absolute -right-9 top-5 w-36 rotate-45 py-1 text-center font-heading text-[10px] font-bold uppercase tracking-wider text-white shadow-sm ${
                   section.billingBadge.includes("One-Time")
-                    ? "bg-brand-primary/10 text-brand-primary"
-                    : "bg-brand-accent/10 text-brand-accent"
+                    ? "bg-brand-primary"
+                    : "bg-brand-accent"
                 }`}
               >
                 {section.billingBadge}
               </span>
+            </div>
+
+            <div className="flex items-center gap-2.5 border-b border-border-subtle pb-4 pr-14">
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-primary/10 text-brand-primary">
+                <Layers className="h-4 w-4" />
+              </span>
+              <h3 className="font-heading text-lg font-bold text-brand-navy">
+                {section.title}
+              </h3>
             </div>
 
             <ul className="mt-4 grid gap-2.5 sm:grid-cols-1">
