@@ -283,10 +283,10 @@ export const clientReviewsData = {
   subtitle:
     "We greatly appreciate our clients' feedback, as it motivates us to continuously enhance our service standards and deliver better results. Take a look at what our satisfied customers have to share about their experiences with our SEO solutions:",
   profiles: [
-    { name: "Ellipse Christie", company: "Eileen" },
+    { name: "Ellie Christie", company: "Eileen" },
     { name: "Kyle Nelson", company: "Results Imagery" },
     { name: "Sam Mehdi", company: "Cos Freight" },
-    { name: "Jaskaran", company: "Spiffyclean.com.au" },
+    { name: "Jaskaran Singh", company: "Spiffy Clean" },
   ] satisfies ClientProfile[],
   reviews: [
     {

@@ -3,10 +3,10 @@ import { Container, SectionHeading } from "@/components/ui";
 import { clientReviewsData } from "@/data/homepage";
 
 const clientPhotoMap: Record<string, string> = {
-  "Ellipse Christie": "/images/rbs/Ellipse-2.png",
-  "Kyle Nelson": "/images/rbs/Kyle-Nelson.png",
-  "Sam Mehdi": "/images/rbs/Sam-Mehdi.png",
-  Jaskaran: "/images/rbs/Jaskaran.png",
+  "Ellie Christie": "/images/rbs/ellie-christie.jpg",
+  "Kyle Nelson": "/images/rbs/kyle-nelson-profile.jpg",
+  "Sam Mehdi": "/images/rbs/sam-mehdi-profile.jpg",
+  "Jaskaran Singh": "/images/rbs/jaskaran-singh.jpg",
 };
 
 export function ClientReviewsSection() {
@@ -20,29 +20,31 @@ export function ClientReviewsSection() {
         />
 
         {/* Client Profiles Strip */}
-        <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
+        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {clientReviewsData.profiles.map((profile) => {
             const photoSrc = clientPhotoMap[profile.name];
             return (
               <div
                 key={profile.name}
-                className="rounded-xl border border-border-subtle bg-[#f8f8f8] p-4 text-center shadow-card"
+                className="flex h-full flex-col items-center justify-center rounded-xl border border-border-subtle bg-[#f8f8f8] p-5 text-center shadow-card"
               >
                 {photoSrc ? (
                   <img
                     src={photoSrc}
                     alt={profile.name}
-                    className="mx-auto h-14 w-14 rounded-full border border-border-subtle object-cover"
+                    className="mx-auto h-16 w-16 rounded-full border border-border-subtle object-cover"
                   />
                 ) : (
-                  <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand-navy font-heading text-base font-bold text-white">
+                  <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-brand-navy font-heading text-base font-bold text-white">
                     {profile.name.slice(0, 2)}
                   </div>
                 )}
                 <h4 className="mt-3 font-heading text-sm font-bold text-brand-navy">
                   {profile.name}
                 </h4>
-                <p className="text-xs text-text-subtle">{profile.company}</p>
+                <p className="mt-0.5 text-xs text-text-subtle">
+                  {profile.company}
+                </p>
               </div>
             );
           })}
