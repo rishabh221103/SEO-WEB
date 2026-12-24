@@ -188,12 +188,12 @@ export function BrandingPackageDetailTemplate({
 
           <div className="grid items-start gap-8 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <div className="flex flex-wrap items-baseline justify-between gap-4">
+              <div className="flex flex-wrap items-center gap-3">
                 <h1 className="font-heading text-3xl font-extrabold leading-tight text-brand-navy sm:text-4xl lg:text-5xl">
                   {hero.title}
                 </h1>
                 {hero.displayPrice && (
-                  <span className="shrink-0 font-heading text-2xl font-extrabold text-brand-accent sm:text-3xl">
+                  <span className="inline-flex shrink-0 items-center rounded-full border border-brand-accent/30 bg-brand-accent/10 px-4 py-1.5 font-heading text-lg font-extrabold text-brand-accent sm:text-xl">
                     {hero.displayPrice}
                   </span>
                 )}
