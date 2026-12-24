@@ -30,8 +30,18 @@ export default function BrandingPage() {
   return (
     <>
       {/* 1. Hero Section */}
-      <section className="bg-surface-slate py-12 lg:py-16">
-        <Container>
+      <section className="relative overflow-hidden bg-surface-slate py-12 lg:py-16">
+        <img
+          src="/images/rbs/branding-hero-bg.jpg"
+          alt=""
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover object-right"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-white/85 via-white/60 to-transparent lg:from-white/50 lg:via-transparent"
+        />
+        <Container className="relative z-10">
           <div className="mb-6">
             <Breadcrumb
               items={brandingPageData.breadcrumb}
