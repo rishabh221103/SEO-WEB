@@ -30,18 +30,8 @@ export default function BrandingPage() {
   return (
     <>
       {/* 1. Hero Section */}
-      <section className="relative overflow-hidden bg-surface-slate py-12 lg:py-16">
-        <img
-          src="/images/rbs/branding-hero-bg.jpg"
-          alt=""
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 h-full w-full object-cover object-right"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-white/85 via-white/60 to-transparent lg:from-white/50 lg:via-transparent"
-        />
-        <Container className="relative z-10">
+      <section className="bg-surface-slate py-12 lg:py-16">
+        <Container>
           <div className="mb-6">
             <Breadcrumb
               items={brandingPageData.breadcrumb}
@@ -49,42 +39,54 @@ export default function BrandingPage() {
             />
           </div>
 
-          <div className="max-w-3xl">
-            <h1 className="font-heading text-3xl font-extrabold leading-tight text-brand-navy sm:text-4xl lg:text-5xl">
-              {hero.heading}
-            </h1>
+          <div className="grid items-center gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-6">
+              <h1 className="font-heading text-3xl font-extrabold leading-tight text-brand-navy sm:text-4xl lg:text-5xl">
+                {hero.heading}
+              </h1>
 
-            <p className="mt-4 text-lg font-medium leading-relaxed text-brand-navy/90 sm:text-xl">
-              {hero.subtitle}
-            </p>
+              <p className="mt-4 text-lg font-medium leading-relaxed text-brand-navy/90 sm:text-xl">
+                {hero.subtitle}
+              </p>
 
-            <p className="mt-4 text-base leading-relaxed text-text-muted">
-              {hero.intro}
-            </p>
+              <p className="mt-4 text-base leading-relaxed text-text-muted">
+                {hero.intro}
+              </p>
 
-            <ul className="mt-6 space-y-2.5">
-              {hero.highlights.map((item) => (
-                <li
-                  key={item}
-                  className="flex items-center gap-2.5 text-sm font-medium text-brand-navy"
+              <ul className="mt-6 space-y-2.5">
+                {hero.highlights.map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-center gap-2.5 text-sm font-medium text-brand-navy"
+                  >
+                    <Check className="h-4 w-4 shrink-0 text-brand-success" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Button href={hero.primaryCta.href} variant="primary" size="lg">
+                  {hero.primaryCta.label}
+                </Button>
+                <Button
+                  href={hero.secondaryCta.href}
+                  variant="outline"
+                  size="lg"
                 >
-                  <Check className="h-4 w-4 shrink-0 text-brand-success" />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
+                  {hero.secondaryCta.label}
+                </Button>
+              </div>
+            </div>
 
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Button href={hero.primaryCta.href} variant="primary" size="lg">
-                {hero.primaryCta.label}
-              </Button>
-              <Button
-                href={hero.secondaryCta.href}
-                variant="outline"
-                size="lg"
-              >
-                {hero.secondaryCta.label}
-              </Button>
+            <div className="lg:col-span-6">
+              <div className="mx-auto max-w-md overflow-hidden rounded-2xl bg-surface-slate lg:max-w-lg">
+                <img
+                  src="/images/rbs/branding-hero-bg.jpg"
+                  alt="SEO and digital brand growth illustration"
+                  className="h-auto w-full object-cover mix-blend-multiply"
+                />
+              </div>
             </div>
           </div>
         </Container>
@@ -107,11 +109,10 @@ export default function BrandingPage() {
             {packages.map((pkg) => (
               <div
                 key={pkg.id}
-                className={`relative flex flex-col justify-between rounded-xl border bg-white p-6 transition-all duration-200 hover:-translate-y-1 sm:p-8 ${
-                  pkg.isPopular
+                className={`relative flex flex-col justify-between rounded-xl border bg-white p-6 transition-all duration-200 hover:-translate-y-1 sm:p-8 ${pkg.isPopular
                     ? "border-brand-accent shadow-card-hover"
                     : "border-border-subtle shadow-card hover:shadow-card-hover"
-                }`}
+                  }`}
               >
                 {pkg.badge && (
                   <div className="absolute -top-3 left-6">
@@ -236,9 +237,8 @@ export default function BrandingPage() {
                   {packages.map((pkg) => (
                     <th
                       key={pkg.id}
-                      className={`px-4 py-5 text-center ${
-                        pkg.isPopular ? "bg-brand-accent/15" : ""
-                      }`}
+                      className={`px-4 py-5 text-center ${pkg.isPopular ? "bg-brand-accent/15" : ""
+                        }`}
                     >
                       {pkg.badge && (
                         <span className="mb-1.5 inline-block rounded-full bg-brand-accent px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
@@ -279,11 +279,10 @@ export default function BrandingPage() {
                           (val, idx) => (
                             <td
                               key={idx}
-                              className={`px-4 py-3.5 text-center text-sm ${
-                                packages[idx]?.isPopular
+                              className={`px-4 py-3.5 text-center text-sm ${packages[idx]?.isPopular
                                   ? "bg-brand-accent/[0.03]"
                                   : ""
-                              }`}
+                                }`}
                             >
                               {val === true ? (
                                 <Check className="mx-auto h-4 w-4 text-brand-success" />
